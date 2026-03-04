@@ -1,0 +1,149 @@
+[
+  {
+    "video_id": "不懂拉丁文的清朝，是如何谈判成功的？#尼布楚条约 #清朝 #俄罗斯 #历史 #陈浩武.mp3",
+    "ok": false,
+    "segment_results": [
+      {
+        "seg_idx": 0,
+        "ok": true,
+        "used_frame_count": 9,
+        "topk_count": 2,
+        "answer": "这组视频帧展示了两场对话，分别是陈浩武与赵岩和陈浩武与赵岩的对话。在这些对话中，他们讨论了如何与俄罗斯合作的问题。视频内容还提到，耶稣会在中国征服皇室后，进入宫廷并成为路易十四皇帝身边的红人。"
+      },
+      {
+        "seg_idx": 1,
+        "ok": true,
+        "used_frame_count": 9,
+        "topk_count": 2,
+        "answer": "法国国王路易十四在1685年派了六个传教士到中国，作为他的特使去见清朝皇帝康熙。这是为了什么目的呢？这是因为当时法国开始崛起，路易十四时代推行重商主义政策。"
+      },
+      {
+        "seg_idx": 2,
+        "ok": true,
+        "used_frame_count": 8,
+        "topk_count": 2,
+        "answer": "在这段视频中，我们可以看到一个历史性的辩论场景，双方都在讨论如何和大国合作。其中一位辩论者提出了一个观点，认为要打破由西班牙和葡萄牙所垄断的大航海局面，需要建立一个新的格局，即巴黎北京轴心，并用这些祖先来取代西班牙和葡萄牙对世界的霸占。他首先派了六个夜幕后的传教士来到中国，这些人被称为国王的数学家，实际上都是科学家。"
+      },
+      {
+        "seg_idx": 3,
+        "ok": true,
+        "used_frame_count": 9,
+        "topk_count": 2,
+        "answer": "视频中展示了几个场景，包括三个人物在雪中交流、两个人讨论和一个人的画像。这些场景可能与讨论清朝历史人物有关，特别是提到一位名叫章程的人物，他后来为国家立下了大功。"
+      },
+      {
+        "seg_idx": 4,
+        "ok": false,
+        "error": "CUDA out of memory. Tried to allocate 7.51 GiB. GPU 2 has a total capacity of 23.69 GiB of which 3.16 GiB is free. Including non-PyTorch memory, this process has 20.51 GiB memory in use. Of the allocated memory 19.90 GiB is allocated by PyTorch, and 306.92 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)"
+      },
+      {
+        "seg_idx": 5,
+        "ok": true,
+        "used_frame_count": 10,
+        "topk_count": 2,
+        "answer": "在讨论中，提到格尔丹可能会和俄国人合作，这将给清朝带来麻烦。传教士掌握了这个信息，因为他们知道格尔丹一定会让步，因为他们急于解决这个问题。同时，彼得大帝也打算采取行动，但不清楚他要对付谁。"
+      },
+      {
+        "seg_idx": 6,
+        "ok": false,
+        "error": "CUDA out of memory. Tried to allocate 7.73 GiB. GPU 2 has a total capacity of 23.69 GiB of which 2.95 GiB is free. Including non-PyTorch memory, this process has 20.72 GiB memory in use. Of the allocated memory 17.02 GiB is allocated by PyTorch, and 3.39 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)"
+      },
+      {
+        "seg_idx": 7,
+        "ok": true,
+        "used_frame_count": 8,
+        "topk_count": 2,
+        "answer": "视频中的两个男人在进行一场关于如何与俄罗斯合作的讨论。他们讨论了颜某辉及其传教士在谈判中所起的作用，并提到了尼布楚条约。通过历史图片，他们进一步探讨了这个条约对双方的影响。"
+      },
+      {
+        "seg_idx": 8,
+        "ok": false,
+        "error": "CUDA out of memory. Tried to allocate 7.85 GiB. GPU 2 has a total capacity of 23.69 GiB of which 4.36 GiB is free. Including non-PyTorch memory, this process has 19.30 GiB memory in use. Of the allocated memory 17.67 GiB is allocated by PyTorch, and 1.33 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)"
+      },
+      {
+        "seg_idx": 9,
+        "ok": true,
+        "used_frame_count": 9,
+        "topk_count": 2,
+        "answer": "陈老师在八十多个国家走过，积累了丰富的经验和知识，他提到过一场历史性的划定边界的谈判，背后还有一场传教士为代表的暗战，这场谈判和暗战反映了当时国际格局的变化。"
+      },
+      {
+        "seg_idx": 10,
+        "ok": false,
+        "error": "CUDA out of memory. Tried to allocate 7.51 GiB. GPU 2 has a total capacity of 23.69 GiB of which 2.58 GiB is free. Including non-PyTorch memory, this process has 21.09 GiB memory in use. Of the allocated memory 18.08 GiB is allocated by PyTorch, and 2.70 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)"
+      },
+      {
+        "seg_idx": 11,
+        "ok": true,
+        "used_frame_count": 8,
+        "topk_count": 2,
+        "answer": "这个视频是采访陈老师，他谈到了他朋友圈里结交了很多著名学者和好友。他还提到，人生就是混一个高质量的朋友圈，所以鼓励大家加入他的朋友圈。"
+      }
+    ]
+  },
+  {
+    "video_id": "此行到海宁，我还有一个很重要的心愿，就是来一趟徐志摩的故居，给这位伟大的诗人以及思想家鞠个躬！ #徐志摩 #海宁 #陈浩武 #历史.mp3",
+    "ok": false,
+    "segment_results": [
+      {
+        "seg_idx": 0,
+        "ok": false,
+        "error": "CUDA out of memory. Tried to allocate 7.51 GiB. GPU 2 has a total capacity of 23.69 GiB of which 4.21 GiB is free. Including non-PyTorch memory, this process has 19.46 GiB memory in use. Of the allocated memory 18.06 GiB is allocated by PyTorch, and 1.09 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)"
+      },
+      {
+        "seg_idx": 1,
+        "ok": false,
+        "error": "CUDA out of memory. Tried to allocate 7.51 GiB. GPU 2 has a total capacity of 23.69 GiB of which 7.27 GiB is free. Including non-PyTorch memory, this process has 16.39 GiB memory in use. Of the allocated memory 12.62 GiB is allocated by PyTorch, and 3.46 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)"
+      },
+      {
+        "seg_idx": 2,
+        "ok": false,
+        "error": "CUDA out of memory. Tried to allocate 7.51 GiB. GPU 2 has a total capacity of 23.69 GiB of which 7.27 GiB is free. Including non-PyTorch memory, this process has 16.39 GiB memory in use. Of the allocated memory 10.45 GiB is allocated by PyTorch, and 5.64 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)"
+      },
+      {
+        "seg_idx": 3,
+        "ok": false,
+        "error": "CUDA out of memory. Tried to allocate 7.85 GiB. GPU 2 has a total capacity of 23.69 GiB of which 7.27 GiB is free. Including non-PyTorch memory, this process has 16.39 GiB memory in use. Of the allocated memory 15.77 GiB is allocated by PyTorch, and 321.30 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)"
+      },
+      {
+        "seg_idx": 4,
+        "ok": false,
+        "error": "CUDA out of memory. Tried to allocate 7.69 GiB. GPU 2 has a total capacity of 23.69 GiB of which 1.98 GiB is free. Including non-PyTorch memory, this process has 21.69 GiB memory in use. Of the allocated memory 21.04 GiB is allocated by PyTorch, and 342.08 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)"
+      },
+      {
+        "seg_idx": 5,
+        "ok": true,
+        "used_frame_count": 9,
+        "topk_count": 2,
+        "answer": "当时西方经济陷入大萧条，而苏联在进行五年计划，经过十年发展，苏联建立了工业基础并完成了重大建设，经济翻番。"
+      },
+      {
+        "seg_idx": 6,
+        "ok": false,
+        "error": "CUDA out of memory. Tried to allocate 7.73 GiB. GPU 2 has a total capacity of 23.69 GiB of which 7.16 GiB is free. Including non-PyTorch memory, this process has 16.50 GiB memory in use. Of the allocated memory 15.72 GiB is allocated by PyTorch, and 489.24 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)"
+      },
+      {
+        "seg_idx": 7,
+        "ok": false,
+        "error": "CUDA out of memory. Tried to allocate 7.85 GiB. GPU 2 has a total capacity of 23.69 GiB of which 7.16 GiB is free. Including non-PyTorch memory, this process has 16.50 GiB memory in use. Of the allocated memory 13.33 GiB is allocated by PyTorch, and 2.87 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)"
+      },
+      {
+        "seg_idx": 8,
+        "ok": false,
+        "error": "CUDA out of memory. Tried to allocate 7.51 GiB. GPU 2 has a total capacity of 23.69 GiB of which 1.87 GiB is free. Including non-PyTorch memory, this process has 21.79 GiB memory in use. Of the allocated memory 18.58 GiB is allocated by PyTorch, and 2.91 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)"
+      },
+      {
+        "seg_idx": 9,
+        "ok": true,
+        "used_frame_count": 9,
+        "topk_count": 2,
+        "answer": "徐志摩是一个被低估的思想家，他在全球知识分子集体左转的背景下，看到了乌托邦计划背后残酷的事实。一百年后，历史证明了他的判断是正确的。因此，他有一个心愿，在徐志摩的故居前深深鞠躬，向这位逝去的人物道歉。"
+      },
+      {
+        "seg_idx": 10,
+        "ok": false,
+        "error": "CUDA out of memory. Tried to allocate 7.69 GiB. GPU 2 has a total capacity of 23.69 GiB of which 7.30 GiB is free. Including non-PyTorch memory, this process has 16.36 GiB memory in use. Of the allocated memory 15.68 GiB is allocated by PyTorch, and 383.97 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)"
+      }
+    ]
+  }
+]

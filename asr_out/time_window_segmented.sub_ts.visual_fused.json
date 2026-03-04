@@ -1,0 +1,5989 @@
+[
+  {
+    "video_id": "不懂拉丁文的清朝，是如何谈判成功的？#尼布楚条约 #清朝 #俄罗斯 #历史 #陈浩武.mp3",
+    "segments": [
+      {
+        "start": 0.22,
+        "end": 30.12,
+        "text": "但是他们既不懂拉丁文，也不懂国际法，更不知道彼得大帝为何人。所以整个谈判其实是这个研讨会的这些传教士在底下谈判。这个我要特别讲一个什么故事呢？是耶稣会在征服了中国的皇室以后，就是他进入到皇家进入到宫廷以后，他们在法国也进入到路易十四的宫廷，进入到凡凡尔赛宫，成了路易十四皇帝身边的这些红人哦。",
+        "clip": {
+          "start": 0,
+          "end": 33.12,
+          "path": "time_clip/不懂拉丁文的清朝，是如何谈判成功的？#尼布楚条约 #清朝 #俄罗斯 #历史 #陈浩武/segment_0001.mp4"
+        },
+        "sub_sentences": [
+          "但是他们既不懂拉丁文，也不懂国际法，更不知道彼得大帝为何人。",
+          "所以整个谈判其实是这个研讨会的这些传教士在底下谈判。",
+          "这个我要特别讲一个什么故事呢？",
+          "是耶稣会在征服了中国的皇室以后，就是他进入到皇家进入到宫廷以后，他们在法国也进入到路易十四的宫廷，进入到凡凡尔赛宫，成了路易十四皇帝身边的这些红人哦。"
+        ],
+        "sub_sentences_with_ts": [
+          {
+            "text": "但是他们既不懂拉丁文，也不懂国际法，更不知道彼得大帝为何人。",
+            "start": 0.22,
+            "end": 4.88,
+            "align_score": 1.0,
+            "method": "asr_words",
+            "global_centrality": 0.570171,
+            "contribution": 0.00040001,
+            "gate": 0.4,
+            "contribution_gated": 0.00016,
+            "centrality_norm": 0.206329,
+            "contribution_norm": 0.00047,
+            "fused_score": 0.062228,
+            "frame_pool_times": [
+              0.22,
+              2.55,
+              4.88,
+              -0.78,
+              31.12,
+              5.203,
+              10.187,
+              15.17,
+              20.153,
+              25.137
+            ],
+            "frame_pool_sources": [
+              "sub_start",
+              "sub_mid",
+              "sub_end",
+              "seg_left_pad",
+              "seg_right_pad",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global"
+            ],
+            "visual_sim_max": 0.290724,
+            "visual_sim_norm": 0.464947,
+            "text_score_norm_for_fusion": 0.035398,
+            "final_score": 0.164263
+          },
+          {
+            "text": "所以整个谈判其实是这个研讨会的这些传教士在底下谈判。",
+            "start": 4.88,
+            "end": 9.42,
+            "align_score": 0.9615,
+            "method": "asr_words",
+            "global_centrality": 0.638869,
+            "contribution": 0.00035214,
+            "gate": 1.0,
+            "contribution_gated": 0.00035214,
+            "centrality_norm": 0.573766,
+            "contribution_norm": 0.948254,
+            "fused_score": 0.835907,
+            "frame_pool_times": [
+              4.88,
+              7.15,
+              9.42,
+              -0.78,
+              31.12,
+              5.203,
+              10.187,
+              15.17,
+              20.153,
+              25.137
+            ],
+            "frame_pool_sources": [
+              "sub_start",
+              "sub_mid",
+              "sub_end",
+              "seg_left_pad",
+              "seg_right_pad",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global"
+            ],
+            "visual_sim_max": 0.299319,
+            "visual_sim_norm": 0.640194,
+            "text_score_norm_for_fusion": 0.983469,
+            "final_score": 0.880487
+          },
+          {
+            "text": "这个我要特别讲一个什么故事呢？",
+            "start": 9.42,
+            "end": 11.44,
+            "align_score": 1.0,
+            "method": "asr_words",
+            "global_centrality": 0.573934,
+            "contribution": 0.00039738,
+            "gate": 0.431238,
+            "contribution_gated": 0.00017137,
+            "centrality_norm": 0.226453,
+            "contribution_norm": 0.056528,
+            "fused_score": 0.107506,
+            "frame_pool_times": [
+              9.42,
+              10.43,
+              11.44,
+              -0.78,
+              31.12,
+              5.203,
+              10.187,
+              15.17,
+              20.153,
+              25.137
+            ],
+            "frame_pool_sources": [
+              "sub_start",
+              "sub_mid",
+              "sub_end",
+              "seg_left_pad",
+              "seg_right_pad",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global"
+            ],
+            "visual_sim_max": 0.30742,
+            "visual_sim_norm": 0.805401,
+            "text_score_norm_for_fusion": 0.090882,
+            "final_score": 0.305238
+          },
+          {
+            "text": "是耶稣会在征服了中国的皇室以后，就是他进入到皇家进入到宫廷以后，他们在法国也进入到路易十四的宫廷，进入到凡凡尔赛宫，成了路易十四皇帝身边的这些红人哦。",
+            "start": 11.9,
+            "end": 30.12,
+            "align_score": 1.0,
+            "method": "asr_words",
+            "global_centrality": 0.661051,
+            "contribution": 0.00033575,
+            "gate": 1.0,
+            "contribution_gated": 0.00033575,
+            "centrality_norm": 0.692408,
+            "contribution_norm": 0.8674,
+            "fused_score": 0.814902,
+            "frame_pool_times": [
+              11.9,
+              21.01,
+              30.12,
+              -0.78,
+              31.12,
+              5.203,
+              10.187,
+              15.17,
+              20.153,
+              25.137
+            ],
+            "frame_pool_sources": [
+              "sub_start",
+              "sub_mid",
+              "sub_end",
+              "seg_left_pad",
+              "seg_right_pad",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global"
+            ],
+            "visual_sim_max": 0.301831,
+            "visual_sim_norm": 0.691418,
+            "text_score_norm_for_fusion": 0.95773,
+            "final_score": 0.877836
+          }
+        ],
+        "topk_key_sub_sentences": [
+          {
+            "rank": 1,
+            "sub_idx": 1,
+            "text": "所以整个谈判其实是这个研讨会的这些传教士在底下谈判。",
+            "start": 4.88,
+            "end": 9.42,
+            "final_score": 0.880487,
+            "context_sentences": [
+              {
+                "role": "left_pad",
+                "sub_idx": 0,
+                "text": "但是他们既不懂拉丁文，也不懂国际法，更不知道彼得大帝为何人。",
+                "start": 0.22,
+                "end": 4.88,
+                "final_score": 0.164263
+              },
+              {
+                "role": "right_pad",
+                "sub_idx": 2,
+                "text": "这个我要特别讲一个什么故事呢？",
+                "start": 9.42,
+                "end": 11.44,
+                "final_score": 0.305238
+              }
+            ],
+            "frame_plan": [
+              {
+                "time": 4.88,
+                "source": "key_start"
+              },
+              {
+                "time": 7.15,
+                "source": "key_mid"
+              },
+              {
+                "time": 9.42,
+                "source": "key_end"
+              },
+              {
+                "time": 2.55,
+                "source": "left_pad_mid"
+              },
+              {
+                "time": 10.43,
+                "source": "right_pad_mid"
+              },
+              {
+                "time": 0.0,
+                "source": "clip_left_pad_3s"
+              },
+              {
+                "time": 31.12,
+                "source": "clip_right_pad_3s"
+              }
+            ]
+          },
+          {
+            "rank": 2,
+            "sub_idx": 3,
+            "text": "是耶稣会在征服了中国的皇室以后，就是他进入到皇家进入到宫廷以后，他们在法国也进入到路易十四的宫廷，进入到凡凡尔赛宫，成了路易十四皇帝身边的这些红人哦。",
+            "start": 11.9,
+            "end": 30.12,
+            "final_score": 0.877836,
+            "context_sentences": [
+              {
+                "role": "left_pad",
+                "sub_idx": 2,
+                "text": "这个我要特别讲一个什么故事呢？",
+                "start": 9.42,
+                "end": 11.44,
+                "final_score": 0.305238
+              }
+            ],
+            "frame_plan": [
+              {
+                "time": 11.9,
+                "source": "key_start"
+              },
+              {
+                "time": 21.01,
+                "source": "key_mid"
+              },
+              {
+                "time": 30.12,
+                "source": "key_end"
+              },
+              {
+                "time": 10.43,
+                "source": "left_pad_mid"
+              },
+              {
+                "time": 0.0,
+                "source": "clip_left_pad_3s"
+              },
+              {
+                "time": 31.12,
+                "source": "clip_right_pad_3s"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "start": 31.0,
+        "end": 56.725,
+        "text": "所以法国的路易十四国王曾经很有意思，他在一六八五年的时候，派了六个约莫会的传教士到中国啊，作为路易十四国王的特使来见谁见康熙皇帝。为什么要这样做呢？因为这个时候法国已经开始在崛起，在路易十四时代，法国开始崛起重商主义。",
+        "clip": {
+          "start": 28.0,
+          "end": 59.725,
+          "path": "time_clip/不懂拉丁文的清朝，是如何谈判成功的？#尼布楚条约 #清朝 #俄罗斯 #历史 #陈浩武/segment_0002.mp4"
+        },
+        "sub_sentences": [
+          "所以法国的路易十四国王曾经很有意思，他在一六八五年的时候，派了六个约莫会的传教士到中国啊，作为路易十四国王的特使来见谁见康熙皇帝。",
+          "为什么要这样做呢？",
+          "因为这个时候法国已经开始在崛起，在路易十四时代，法国开始崛起重商主义。"
+        ],
+        "sub_sentences_with_ts": [
+          {
+            "text": "所以法国的路易十四国王曾经很有意思，他在一六八五年的时候，派了六个约莫会的传教士到中国啊，作为路易十四国王的特使来见谁见康熙皇帝。",
+            "start": 31.0,
+            "end": 49.51,
+            "align_score": 1.0,
+            "method": "asr_words",
+            "global_centrality": 0.643161,
+            "contribution": 0.00034916,
+            "gate": 1.0,
+            "contribution_gated": 0.00034916,
+            "centrality_norm": 0.596723,
+            "contribution_norm": 0.933553,
+            "fused_score": 0.832504,
+            "frame_pool_times": [
+              31.0,
+              40.255,
+              49.51,
+              30.0,
+              57.725,
+              35.288,
+              39.575,
+              43.863,
+              48.15,
+              52.438
+            ],
+            "frame_pool_sources": [
+              "sub_start",
+              "sub_mid",
+              "sub_end",
+              "seg_left_pad",
+              "seg_right_pad",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global"
+            ],
+            "visual_sim_max": 0.282631,
+            "visual_sim_norm": 0.299908,
+            "text_score_norm_for_fusion": 0.979299,
+            "final_score": 0.775482
+          },
+          {
+            "text": "为什么要这样做呢？",
+            "start": 50.005,
+            "end": 51.265,
+            "align_score": 1.0,
+            "method": "asr_words",
+            "global_centrality": 0.60457,
+            "contribution": 0.00037688,
+            "gate": 0.800874,
+            "contribution_gated": 0.00030183,
+            "centrality_norm": 0.390312,
+            "contribution_norm": 0.700083,
+            "fused_score": 0.607152,
+            "frame_pool_times": [
+              50.005,
+              50.635,
+              51.265,
+              30.0,
+              57.725,
+              35.288,
+              39.575,
+              43.863,
+              48.15,
+              52.438
+            ],
+            "frame_pool_sources": [
+              "sub_start",
+              "sub_mid",
+              "sub_end",
+              "seg_left_pad",
+              "seg_right_pad",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global"
+            ],
+            "visual_sim_max": 0.2921,
+            "visual_sim_norm": 0.493005,
+            "text_score_norm_for_fusion": 0.703151,
+            "final_score": 0.640108
+          },
+          {
+            "text": "因为这个时候法国已经开始在崛起，在路易十四时代，法国开始崛起重商主义。",
+            "start": 51.265,
+            "end": 56.725,
+            "align_score": 0.9697,
+            "method": "asr_words",
+            "global_centrality": 0.583478,
+            "contribution": 0.0003913,
+            "gate": 0.546395,
+            "contribution_gated": 0.00021381,
+            "centrality_norm": 0.277502,
+            "contribution_norm": 0.265872,
+            "fused_score": 0.269361,
+            "frame_pool_times": [
+              51.265,
+              53.995,
+              56.725,
+              30.0,
+              57.725,
+              35.288,
+              39.575,
+              43.863,
+              48.15,
+              52.438
+            ],
+            "frame_pool_sources": [
+              "sub_start",
+              "sub_mid",
+              "sub_end",
+              "seg_left_pad",
+              "seg_right_pad",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global"
+            ],
+            "visual_sim_max": 0.282717,
+            "visual_sim_norm": 0.301658,
+            "text_score_norm_for_fusion": 0.28922,
+            "final_score": 0.292951
+          }
+        ],
+        "topk_key_sub_sentences": [
+          {
+            "rank": 1,
+            "sub_idx": 0,
+            "text": "所以法国的路易十四国王曾经很有意思，他在一六八五年的时候，派了六个约莫会的传教士到中国啊，作为路易十四国王的特使来见谁见康熙皇帝。",
+            "start": 31.0,
+            "end": 49.51,
+            "final_score": 0.775482,
+            "context_sentences": [
+              {
+                "role": "right_pad",
+                "sub_idx": 1,
+                "text": "为什么要这样做呢？",
+                "start": 50.005,
+                "end": 51.265,
+                "final_score": 0.640108
+              }
+            ],
+            "frame_plan": [
+              {
+                "time": 31.0,
+                "source": "key_start"
+              },
+              {
+                "time": 40.255,
+                "source": "key_mid"
+              },
+              {
+                "time": 49.51,
+                "source": "key_end"
+              },
+              {
+                "time": 50.635,
+                "source": "right_pad_mid"
+              },
+              {
+                "time": 30.0,
+                "source": "clip_left_pad_3s"
+              },
+              {
+                "time": 57.725,
+                "source": "clip_right_pad_3s"
+              }
+            ]
+          },
+          {
+            "rank": 2,
+            "sub_idx": 1,
+            "text": "为什么要这样做呢？",
+            "start": 50.005,
+            "end": 51.265,
+            "final_score": 0.640108,
+            "context_sentences": [
+              {
+                "role": "left_pad",
+                "sub_idx": 0,
+                "text": "所以法国的路易十四国王曾经很有意思，他在一六八五年的时候，派了六个约莫会的传教士到中国啊，作为路易十四国王的特使来见谁见康熙皇帝。",
+                "start": 31.0,
+                "end": 49.51,
+                "final_score": 0.775482
+              },
+              {
+                "role": "right_pad",
+                "sub_idx": 2,
+                "text": "因为这个时候法国已经开始在崛起，在路易十四时代，法国开始崛起重商主义。",
+                "start": 51.265,
+                "end": 56.725,
+                "final_score": 0.292951
+              }
+            ],
+            "frame_plan": [
+              {
+                "time": 50.005,
+                "source": "key_start"
+              },
+              {
+                "time": 50.635,
+                "source": "key_mid"
+              },
+              {
+                "time": 51.265,
+                "source": "key_end"
+              },
+              {
+                "time": 40.255,
+                "source": "left_pad_mid"
+              },
+              {
+                "time": 53.995,
+                "source": "right_pad_mid"
+              },
+              {
+                "time": 30.0,
+                "source": "clip_left_pad_3s"
+              },
+              {
+                "time": 57.725,
+                "source": "clip_right_pad_3s"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "start": 57.34,
+        "end": 86.82,
+        "text": "他要打破由西班牙和葡萄牙所垄断的这种大航海的局面，他要重构一个新的格局，所以他提出了一个要建立一个巴黎北京轴心，用巴黎北京祖先来取代西班牙、葡萄牙对世界的霸占。所以他首先派了六个夜幕后的传教士来到中国，他给他命名叫国王的数学家，就这帮人全是科学家。",
+        "clip": {
+          "start": 54.34,
+          "end": 89.82,
+          "path": "time_clip/不懂拉丁文的清朝，是如何谈判成功的？#尼布楚条约 #清朝 #俄罗斯 #历史 #陈浩武/segment_0003.mp4"
+        },
+        "sub_sentences": [
+          "他要打破由西班牙和葡萄牙所垄断的这种大航海的局面，他要重构一个新的格局，所以他提出了一个要建立一个巴黎北京轴心，用巴黎北京祖先来取代西班牙、葡萄牙对世界的霸占。",
+          "所以他首先派了六个夜幕后的传教士来到中国，他给他命名叫国王的数学家，就这帮人全是科学家。"
+        ],
+        "sub_sentences_with_ts": [
+          {
+            "text": "他要打破由西班牙和葡萄牙所垄断的这种大航海的局面，他要重构一个新的格局，所以他提出了一个要建立一个巴黎北京轴心，用巴黎北京祖先来取代西班牙、葡萄牙对世界的霸占。",
+            "start": 57.34,
+            "end": 75.93,
+            "align_score": 1.0,
+            "method": "asr_words",
+            "global_centrality": 0.643146,
+            "contribution": 0.00034904,
+            "gate": 1.0,
+            "contribution_gated": 0.00034904,
+            "centrality_norm": 0.596639,
+            "contribution_norm": 0.932965,
+            "fused_score": 0.832067,
+            "frame_pool_times": [
+              57.34,
+              66.635,
+              75.93,
+              56.34,
+              87.82,
+              62.253,
+              67.167,
+              72.08,
+              76.993,
+              81.907
+            ],
+            "frame_pool_sources": [
+              "sub_start",
+              "sub_mid",
+              "sub_end",
+              "seg_left_pad",
+              "seg_right_pad",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global"
+            ],
+            "visual_sim_max": 0.289664,
+            "visual_sim_norm": 0.443323,
+            "text_score_norm_for_fusion": 0.978764,
+            "final_score": 0.818131
+          },
+          {
+            "text": "所以他首先派了六个夜幕后的传教士来到中国，他给他命名叫国王的数学家，就这帮人全是科学家。",
+            "start": 76.47,
+            "end": 86.82,
+            "align_score": 1.0,
+            "method": "asr_words",
+            "global_centrality": 0.549127,
+            "contribution": 0.00041318,
+            "gate": 0.4,
+            "contribution_gated": 0.00016527,
+            "centrality_norm": 0.093773,
+            "contribution_norm": 0.026461,
+            "fused_score": 0.046655,
+            "frame_pool_times": [
+              76.47,
+              81.645,
+              86.82,
+              56.34,
+              87.82,
+              62.253,
+              67.167,
+              72.08,
+              76.993,
+              81.907
+            ],
+            "frame_pool_sources": [
+              "sub_start",
+              "sub_mid",
+              "sub_end",
+              "seg_left_pad",
+              "seg_right_pad",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global"
+            ],
+            "visual_sim_max": 0.287371,
+            "visual_sim_norm": 0.396571,
+            "text_score_norm_for_fusion": 0.016315,
+            "final_score": 0.130392
+          }
+        ],
+        "topk_key_sub_sentences": [
+          {
+            "rank": 1,
+            "sub_idx": 0,
+            "text": "他要打破由西班牙和葡萄牙所垄断的这种大航海的局面，他要重构一个新的格局，所以他提出了一个要建立一个巴黎北京轴心，用巴黎北京祖先来取代西班牙、葡萄牙对世界的霸占。",
+            "start": 57.34,
+            "end": 75.93,
+            "final_score": 0.818131,
+            "context_sentences": [
+              {
+                "role": "right_pad",
+                "sub_idx": 1,
+                "text": "所以他首先派了六个夜幕后的传教士来到中国，他给他命名叫国王的数学家，就这帮人全是科学家。",
+                "start": 76.47,
+                "end": 86.82,
+                "final_score": 0.130392
+              }
+            ],
+            "frame_plan": [
+              {
+                "time": 57.34,
+                "source": "key_start"
+              },
+              {
+                "time": 66.635,
+                "source": "key_mid"
+              },
+              {
+                "time": 75.93,
+                "source": "key_end"
+              },
+              {
+                "time": 81.645,
+                "source": "right_pad_mid"
+              },
+              {
+                "time": 56.34,
+                "source": "clip_left_pad_3s"
+              },
+              {
+                "time": 87.82,
+                "source": "clip_right_pad_3s"
+              }
+            ]
+          },
+          {
+            "rank": 2,
+            "sub_idx": 1,
+            "text": "所以他首先派了六个夜幕后的传教士来到中国，他给他命名叫国王的数学家，就这帮人全是科学家。",
+            "start": 76.47,
+            "end": 86.82,
+            "final_score": 0.130392,
+            "context_sentences": [
+              {
+                "role": "left_pad",
+                "sub_idx": 0,
+                "text": "他要打破由西班牙和葡萄牙所垄断的这种大航海的局面，他要重构一个新的格局，所以他提出了一个要建立一个巴黎北京轴心，用巴黎北京祖先来取代西班牙、葡萄牙对世界的霸占。",
+                "start": 57.34,
+                "end": 75.93,
+                "final_score": 0.818131
+              }
+            ],
+            "frame_plan": [
+              {
+                "time": 76.47,
+                "source": "key_start"
+              },
+              {
+                "time": 81.645,
+                "source": "key_mid"
+              },
+              {
+                "time": 86.82,
+                "source": "key_end"
+              },
+              {
+                "time": 66.635,
+                "source": "left_pad_mid"
+              },
+              {
+                "time": 56.34,
+                "source": "clip_left_pad_3s"
+              },
+              {
+                "time": 87.82,
+                "source": "clip_right_pad_3s"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "start": 87.36,
+        "end": 117.05,
+        "text": "以谁为首呢？以章程白净为首。这个章程后来为中国立了一个大功。你那个什么大功呢？因为当时在他们一六八七年到达北京，一六八八年就是中俄之间开始这个谈判，就是签订尼布索条约。在这个签订尼布索条约期间，法国的路易十四国王所派来的这个耶稣会的这两个重要的传教士学生和章程，这两个人起了极为重要的作用。",
+        "clip": {
+          "start": 84.36,
+          "end": 120.05,
+          "path": "time_clip/不懂拉丁文的清朝，是如何谈判成功的？#尼布楚条约 #清朝 #俄罗斯 #历史 #陈浩武/segment_0004.mp4"
+        },
+        "sub_sentences": [
+          "以谁为首呢？",
+          "以章程白净为首。",
+          "这个章程后来为中国立了一个大功。",
+          "你那个什么大功呢？",
+          "因为当时在他们一六八七年到达北京，一六八八年就是中俄之间开始这个谈判，就是签订尼布索条约。",
+          "在这个签订尼布索条约期间，法国的路易十四国王所派来的这个耶稣会的这两个重要的传教士学生和章程，这两个人起了极为重要的作用。"
+        ],
+        "sub_sentences_with_ts": [
+          {
+            "text": "以谁为首呢？",
+            "start": 87.36,
+            "end": 88.24,
+            "align_score": 1.0,
+            "method": "asr_words",
+            "global_centrality": 0.636656,
+            "contribution": 0.00035393,
+            "gate": 1.0,
+            "contribution_gated": 0.00035393,
+            "centrality_norm": 0.561929,
+            "contribution_norm": 0.957074,
+            "fused_score": 0.83853,
+            "frame_pool_times": [
+              87.36,
+              87.8,
+              88.24,
+              86.36,
+              118.05,
+              92.308,
+              97.257,
+              102.205,
+              107.153,
+              112.102
+            ],
+            "frame_pool_sources": [
+              "sub_start",
+              "sub_mid",
+              "sub_end",
+              "seg_left_pad",
+              "seg_right_pad",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global"
+            ],
+            "visual_sim_max": 0.29508,
+            "visual_sim_norm": 0.553759,
+            "text_score_norm_for_fusion": 0.986683,
+            "final_score": 0.856806
+          },
+          {
+            "text": "以章程白净为首。",
+            "start": 88.24,
+            "end": 89.74,
+            "align_score": 1.0,
+            "method": "asr_words",
+            "global_centrality": 0.584933,
+            "contribution": 0.00039017,
+            "gate": 0.563948,
+            "contribution_gated": 0.00022004,
+            "centrality_norm": 0.285283,
+            "contribution_norm": 0.296602,
+            "fused_score": 0.293207,
+            "frame_pool_times": [
+              88.24,
+              88.99,
+              89.74,
+              86.36,
+              118.05,
+              92.308,
+              97.257,
+              102.205,
+              107.153,
+              112.102
+            ],
+            "frame_pool_sources": [
+              "sub_start",
+              "sub_mid",
+              "sub_end",
+              "seg_left_pad",
+              "seg_right_pad",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global"
+            ],
+            "visual_sim_max": 0.293144,
+            "visual_sim_norm": 0.514276,
+            "text_score_norm_for_fusion": 0.318441,
+            "final_score": 0.377192
+          },
+          {
+            "text": "这个章程后来为中国立了一个大功。",
+            "start": 89.9,
+            "end": 93.045,
+            "align_score": 1.0,
+            "method": "asr_words",
+            "global_centrality": 0.627423,
+            "contribution": 0.00036061,
+            "gate": 1.0,
+            "contribution_gated": 0.00036061,
+            "centrality_norm": 0.512545,
+            "contribution_norm": 0.990004,
+            "fused_score": 0.846766,
+            "frame_pool_times": [
+              89.9,
+              91.472,
+              93.045,
+              86.36,
+              118.05,
+              92.308,
+              97.257,
+              102.205,
+              107.153,
+              112.102
+            ],
+            "frame_pool_sources": [
+              "sub_start",
+              "sub_mid",
+              "sub_end",
+              "seg_left_pad",
+              "seg_right_pad",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global"
+            ],
+            "visual_sim_max": 0.287249,
+            "visual_sim_norm": 0.394085,
+            "text_score_norm_for_fusion": 0.996776,
+            "final_score": 0.815969
+          },
+          {
+            "text": "你那个什么大功呢？",
+            "start": 93.045,
+            "end": 94.185,
+            "align_score": 1.0,
+            "method": "asr_words",
+            "global_centrality": 0.531595,
+            "contribution": 0.00042391,
+            "gate": 0.4,
+            "contribution_gated": 0.00016956,
+            "centrality_norm": 0.0,
+            "contribution_norm": 0.04763,
+            "fused_score": 0.033341,
+            "frame_pool_times": [
+              93.045,
+              93.615,
+              94.185,
+              86.36,
+              118.05,
+              92.308,
+              97.257,
+              102.205,
+              107.153,
+              112.102
+            ],
+            "frame_pool_sources": [
+              "sub_start",
+              "sub_mid",
+              "sub_end",
+              "seg_left_pad",
+              "seg_right_pad",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global"
+            ],
+            "visual_sim_max": 0.292349,
+            "visual_sim_norm": 0.498082,
+            "text_score_norm_for_fusion": 0.0,
+            "final_score": 0.149425
+          },
+          {
+            "text": "因为当时在他们一六八七年到达北京，一六八八年就是中俄之间开始这个谈判，就是签订尼布索条约。",
+            "start": 94.185,
+            "end": 103.03,
+            "align_score": 0.9524,
+            "method": "asr_words",
+            "global_centrality": 0.687265,
+            "contribution": 0.00031525,
+            "gate": 1.0,
+            "contribution_gated": 0.00031525,
+            "centrality_norm": 0.832616,
+            "contribution_norm": 0.766259,
+            "fused_score": 0.786166,
+            "frame_pool_times": [
+              94.185,
+              98.608,
+              103.03,
+              86.36,
+              118.05,
+              92.308,
+              97.257,
+              102.205,
+              107.153,
+              112.102
+            ],
+            "frame_pool_sources": [
+              "sub_start",
+              "sub_mid",
+              "sub_end",
+              "seg_left_pad",
+              "seg_right_pad",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global"
+            ],
+            "visual_sim_max": 0.295062,
+            "visual_sim_norm": 0.553401,
+            "text_score_norm_for_fusion": 0.922516,
+            "final_score": 0.811782
+          },
+          {
+            "text": "在这个签订尼布索条约期间，法国的路易十四国王所派来的这个耶稣会的这两个重要的传教士学生和章程，这两个人起了极为重要的作用。",
+            "start": 103.03,
+            "end": 117.05,
+            "align_score": 0.9655,
+            "method": "asr_words",
+            "global_centrality": 0.624702,
+            "contribution": 0.00036263,
+            "gate": 1.0,
+            "contribution_gated": 0.00036263,
+            "centrality_norm": 0.497989,
+            "contribution_norm": 1.0,
+            "fused_score": 0.849397,
+            "frame_pool_times": [
+              103.03,
+              110.04,
+              117.05,
+              86.36,
+              118.05,
+              92.308,
+              97.257,
+              102.205,
+              107.153,
+              112.102
+            ],
+            "frame_pool_sources": [
+              "sub_start",
+              "sub_mid",
+              "sub_end",
+              "seg_left_pad",
+              "seg_right_pad",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global"
+            ],
+            "visual_sim_max": 0.282925,
+            "visual_sim_norm": 0.30591,
+            "text_score_norm_for_fusion": 1.0,
+            "final_score": 0.791773
+          }
+        ],
+        "topk_key_sub_sentences": [
+          {
+            "rank": 1,
+            "sub_idx": 0,
+            "text": "以谁为首呢？",
+            "start": 87.36,
+            "end": 88.24,
+            "final_score": 0.856806,
+            "context_sentences": [
+              {
+                "role": "right_pad",
+                "sub_idx": 1,
+                "text": "以章程白净为首。",
+                "start": 88.24,
+                "end": 89.74,
+                "final_score": 0.377192
+              }
+            ],
+            "frame_plan": [
+              {
+                "time": 87.36,
+                "source": "key_start"
+              },
+              {
+                "time": 87.8,
+                "source": "key_mid"
+              },
+              {
+                "time": 88.24,
+                "source": "key_end"
+              },
+              {
+                "time": 88.99,
+                "source": "right_pad_mid"
+              },
+              {
+                "time": 86.36,
+                "source": "clip_left_pad_3s"
+              },
+              {
+                "time": 118.05,
+                "source": "clip_right_pad_3s"
+              }
+            ]
+          },
+          {
+            "rank": 2,
+            "sub_idx": 2,
+            "text": "这个章程后来为中国立了一个大功。",
+            "start": 89.9,
+            "end": 93.045,
+            "final_score": 0.815969,
+            "context_sentences": [
+              {
+                "role": "left_pad",
+                "sub_idx": 1,
+                "text": "以章程白净为首。",
+                "start": 88.24,
+                "end": 89.74,
+                "final_score": 0.377192
+              },
+              {
+                "role": "right_pad",
+                "sub_idx": 3,
+                "text": "你那个什么大功呢？",
+                "start": 93.045,
+                "end": 94.185,
+                "final_score": 0.149425
+              }
+            ],
+            "frame_plan": [
+              {
+                "time": 89.9,
+                "source": "key_start"
+              },
+              {
+                "time": 91.472,
+                "source": "key_mid"
+              },
+              {
+                "time": 93.045,
+                "source": "key_end"
+              },
+              {
+                "time": 88.99,
+                "source": "left_pad_mid"
+              },
+              {
+                "time": 93.615,
+                "source": "right_pad_mid"
+              },
+              {
+                "time": 86.36,
+                "source": "clip_left_pad_3s"
+              },
+              {
+                "time": 118.05,
+                "source": "clip_right_pad_3s"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "start": 117.45,
+        "end": 146.9,
+        "text": "为什么？因为他们刚刚从法国过来，他们了解世界大局。这个时候的彼得大帝他为什么急着要和中国来签订李不守条约，是因为他准备要打大北方战争，他要和当时北方的瑞典和芬兰作战，所以他无暇顾及他的后面。他希望尽快的把中俄之间和满清之间的这个关系稳定下来，使他能够集中精力去对付瑞典和芬兰。",
+        "clip": {
+          "start": 114.45,
+          "end": 149.9,
+          "path": "time_clip/不懂拉丁文的清朝，是如何谈判成功的？#尼布楚条约 #清朝 #俄罗斯 #历史 #陈浩武/segment_0005.mp4"
+        },
+        "sub_sentences": [
+          "为什么？",
+          "因为他们刚刚从法国过来，他们了解世界大局。",
+          "这个时候的彼得大帝他为什么急着要和中国来签订李不守条约，是因为他准备要打大北方战争，他要和当时北方的瑞典和芬兰作战，所以他无暇顾及他的后面。",
+          "他希望尽快的把中俄之间和满清之间的这个关系稳定下来，使他能够集中精力去对付瑞典和芬兰。"
+        ],
+        "sub_sentences_with_ts": [
+          {
+            "text": "为什么？",
+            "start": 117.45,
+            "end": 118.11,
+            "align_score": 1.0,
+            "method": "asr_words",
+            "global_centrality": 0.584845,
+            "contribution": 0.00039011,
+            "gate": 0.562889,
+            "contribution_gated": 0.00021959,
+            "centrality_norm": 0.284814,
+            "contribution_norm": 0.294399,
+            "fused_score": 0.291524,
+            "frame_pool_times": [
+              117.45,
+              117.78,
+              118.11,
+              116.45,
+              147.9,
+              122.358,
+              127.267,
+              132.175,
+              137.083,
+              141.992
+            ],
+            "frame_pool_sources": [
+              "sub_start",
+              "sub_mid",
+              "sub_end",
+              "seg_left_pad",
+              "seg_right_pad",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global"
+            ],
+            "visual_sim_max": 0.300643,
+            "visual_sim_norm": 0.667201,
+            "text_score_norm_for_fusion": 0.316379,
+            "final_score": 0.421626
+          },
+          {
+            "text": "因为他们刚刚从法国过来，他们了解世界大局。",
+            "start": 118.11,
+            "end": 121.99,
+            "align_score": 1.0,
+            "method": "asr_words",
+            "global_centrality": 0.673699,
+            "contribution": 0.00032604,
+            "gate": 1.0,
+            "contribution_gated": 0.00032604,
+            "centrality_norm": 0.760059,
+            "contribution_norm": 0.819475,
+            "fused_score": 0.801651,
+            "frame_pool_times": [
+              118.11,
+              120.05,
+              121.99,
+              116.45,
+              147.9,
+              122.358,
+              127.267,
+              132.175,
+              137.083,
+              141.992
+            ],
+            "frame_pool_sources": [
+              "sub_start",
+              "sub_mid",
+              "sub_end",
+              "seg_left_pad",
+              "seg_right_pad",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global"
+            ],
+            "visual_sim_max": 0.284116,
+            "visual_sim_norm": 0.330184,
+            "text_score_norm_for_fusion": 0.941492,
+            "final_score": 0.7581
+          },
+          {
+            "text": "这个时候的彼得大帝他为什么急着要和中国来签订李不守条约，是因为他准备要打大北方战争，他要和当时北方的瑞典和芬兰作战，所以他无暇顾及他的后面。",
+            "start": 121.99,
+            "end": 137.81,
+            "align_score": 0.9697,
+            "method": "asr_words",
+            "global_centrality": 0.64008,
+            "contribution": 0.00035149,
+            "gate": 1.0,
+            "contribution_gated": 0.00035149,
+            "centrality_norm": 0.580241,
+            "contribution_norm": 0.945019,
+            "fused_score": 0.835586,
+            "frame_pool_times": [
+              121.99,
+              129.9,
+              137.81,
+              116.45,
+              147.9,
+              122.358,
+              127.267,
+              132.175,
+              137.083,
+              141.992
+            ],
+            "frame_pool_sources": [
+              "sub_start",
+              "sub_mid",
+              "sub_end",
+              "seg_left_pad",
+              "seg_right_pad",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global"
+            ],
+            "visual_sim_max": 0.300371,
+            "visual_sim_norm": 0.661648,
+            "text_score_norm_for_fusion": 0.983076,
+            "final_score": 0.886648
+          },
+          {
+            "text": "他希望尽快的把中俄之间和满清之间的这个关系稳定下来，使他能够集中精力去对付瑞典和芬兰。",
+            "start": 137.81,
+            "end": 146.9,
+            "align_score": 0.9512,
+            "method": "asr_words",
+            "global_centrality": 0.648597,
+            "contribution": 0.00034511,
+            "gate": 1.0,
+            "contribution_gated": 0.00034511,
+            "centrality_norm": 0.625798,
+            "contribution_norm": 0.91356,
+            "fused_score": 0.827231,
+            "frame_pool_times": [
+              137.81,
+              142.355,
+              146.9,
+              116.45,
+              147.9,
+              122.358,
+              127.267,
+              132.175,
+              137.083,
+              141.992
+            ],
+            "frame_pool_sources": [
+              "sub_start",
+              "sub_mid",
+              "sub_end",
+              "seg_left_pad",
+              "seg_right_pad",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global"
+            ],
+            "visual_sim_max": 0.293006,
+            "visual_sim_norm": 0.511469,
+            "text_score_norm_for_fusion": 0.972838,
+            "final_score": 0.834427
+          }
+        ],
+        "topk_key_sub_sentences": [
+          {
+            "rank": 1,
+            "sub_idx": 2,
+            "text": "这个时候的彼得大帝他为什么急着要和中国来签订李不守条约，是因为他准备要打大北方战争，他要和当时北方的瑞典和芬兰作战，所以他无暇顾及他的后面。",
+            "start": 121.99,
+            "end": 137.81,
+            "final_score": 0.886648,
+            "context_sentences": [
+              {
+                "role": "left_pad",
+                "sub_idx": 1,
+                "text": "因为他们刚刚从法国过来，他们了解世界大局。",
+                "start": 118.11,
+                "end": 121.99,
+                "final_score": 0.7581
+              },
+              {
+                "role": "right_pad",
+                "sub_idx": 3,
+                "text": "他希望尽快的把中俄之间和满清之间的这个关系稳定下来，使他能够集中精力去对付瑞典和芬兰。",
+                "start": 137.81,
+                "end": 146.9,
+                "final_score": 0.834427
+              }
+            ],
+            "frame_plan": [
+              {
+                "time": 121.99,
+                "source": "key_start"
+              },
+              {
+                "time": 129.9,
+                "source": "key_mid"
+              },
+              {
+                "time": 137.81,
+                "source": "key_end"
+              },
+              {
+                "time": 120.05,
+                "source": "left_pad_mid"
+              },
+              {
+                "time": 142.355,
+                "source": "right_pad_mid"
+              },
+              {
+                "time": 116.45,
+                "source": "clip_left_pad_3s"
+              },
+              {
+                "time": 147.9,
+                "source": "clip_right_pad_3s"
+              }
+            ]
+          },
+          {
+            "rank": 2,
+            "sub_idx": 3,
+            "text": "他希望尽快的把中俄之间和满清之间的这个关系稳定下来，使他能够集中精力去对付瑞典和芬兰。",
+            "start": 137.81,
+            "end": 146.9,
+            "final_score": 0.834427,
+            "context_sentences": [
+              {
+                "role": "left_pad",
+                "sub_idx": 2,
+                "text": "这个时候的彼得大帝他为什么急着要和中国来签订李不守条约，是因为他准备要打大北方战争，他要和当时北方的瑞典和芬兰作战，所以他无暇顾及他的后面。",
+                "start": 121.99,
+                "end": 137.81,
+                "final_score": 0.886648
+              }
+            ],
+            "frame_plan": [
+              {
+                "time": 137.81,
+                "source": "key_start"
+              },
+              {
+                "time": 142.355,
+                "source": "key_mid"
+              },
+              {
+                "time": 146.9,
+                "source": "key_end"
+              },
+              {
+                "time": 129.9,
+                "source": "left_pad_mid"
+              },
+              {
+                "time": 116.45,
+                "source": "clip_left_pad_3s"
+              },
+              {
+                "time": 147.9,
+                "source": "clip_right_pad_3s"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "start": 146.9,
+        "end": 179.39,
+        "text": "所以传教士就掌握了这个信息，掌握的这个信息就对于掌握的底牌就知道他一定会让步，对不对？因为他急于要解决这个问题。而且彼得大帝不知道的是，康熙此时也有同等的想法，他要去干谁？他去干准噶尔，就是就是亲准战争，他准备打格尔丹。这个时候格尔丹如果说和俄国人联手，清政府就麻烦了。对，所以这个时候双方其实都是心怀鬼胎的，你知道吧？",
+        "clip": {
+          "start": 143.9,
+          "end": 182.39,
+          "path": "time_clip/不懂拉丁文的清朝，是如何谈判成功的？#尼布楚条约 #清朝 #俄罗斯 #历史 #陈浩武/segment_0006.mp4"
+        },
+        "sub_sentences": [
+          "所以传教士就掌握了这个信息，掌握的这个信息就对于掌握的底牌就知道他一定会让步，对不对？",
+          "因为他急于要解决这个问题。",
+          "而且彼得大帝不知道的是，康熙此时也有同等的想法，他要去干谁？",
+          "他去干准噶尔，就是就是亲准战争，他准备打格尔丹。",
+          "这个时候格尔丹如果说和俄国人联手，清政府就麻烦了。",
+          "对，所以这个时候双方其实都是心怀鬼胎的，你知道吧？"
+        ],
+        "sub_sentences_with_ts": [
+          {
+            "text": "所以传教士就掌握了这个信息，掌握的这个信息就对于掌握的底牌就知道他一定会让步，对不对？",
+            "start": 146.9,
+            "end": 156.33,
+            "align_score": 0.9524,
+            "method": "asr_words",
+            "global_centrality": 0.617445,
+            "contribution": 0.00036776,
+            "gate": 0.956225,
+            "contribution_gated": 0.00035166,
+            "centrality_norm": 0.459179,
+            "contribution_norm": 0.945874,
+            "fused_score": 0.799865,
+            "frame_pool_times": [
+              146.9,
+              151.615,
+              156.33,
+              145.9,
+              180.39,
+              152.315,
+              157.73,
+              163.145,
+              168.56,
+              173.975
+            ],
+            "frame_pool_sources": [
+              "sub_start",
+              "sub_mid",
+              "sub_end",
+              "seg_left_pad",
+              "seg_right_pad",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global"
+            ],
+            "visual_sim_max": 0.285852,
+            "visual_sim_norm": 0.36558,
+            "text_score_norm_for_fusion": 0.939303,
+            "final_score": 0.767186
+          },
+          {
+            "text": "因为他急于要解决这个问题。",
+            "start": 156.33,
+            "end": 158.145,
+            "align_score": 1.0,
+            "method": "asr_words",
+            "global_centrality": 0.627135,
+            "contribution": 0.00036085,
+            "gate": 1.0,
+            "contribution_gated": 0.00036085,
+            "centrality_norm": 0.511003,
+            "contribution_norm": 0.99118,
+            "fused_score": 0.847127,
+            "frame_pool_times": [
+              156.33,
+              157.238,
+              158.145,
+              145.9,
+              180.39,
+              152.315,
+              157.73,
+              163.145,
+              168.56,
+              173.975
+            ],
+            "frame_pool_sources": [
+              "sub_start",
+              "sub_mid",
+              "sub_end",
+              "seg_left_pad",
+              "seg_right_pad",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global"
+            ],
+            "visual_sim_max": 0.296259,
+            "visual_sim_norm": 0.577812,
+            "text_score_norm_for_fusion": 0.997218,
+            "final_score": 0.871396
+          },
+          {
+            "text": "而且彼得大帝不知道的是，康熙此时也有同等的想法，他要去干谁？",
+            "start": 158.145,
+            "end": 164.585,
+            "align_score": 0.9643,
+            "method": "asr_words",
+            "global_centrality": 0.591833,
+            "contribution": 0.0003854,
+            "gate": 0.6472,
+            "contribution_gated": 0.00024943,
+            "centrality_norm": 0.322189,
+            "contribution_norm": 0.441608,
+            "fused_score": 0.405782,
+            "frame_pool_times": [
+              158.145,
+              161.365,
+              164.585,
+              145.9,
+              180.39,
+              152.315,
+              157.73,
+              163.145,
+              168.56,
+              173.975
+            ],
+            "frame_pool_sources": [
+              "sub_start",
+              "sub_mid",
+              "sub_end",
+              "seg_left_pad",
+              "seg_right_pad",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global"
+            ],
+            "visual_sim_max": 0.292497,
+            "visual_sim_norm": 0.501086,
+            "text_score_norm_for_fusion": 0.456391,
+            "final_score": 0.4698
+          },
+          {
+            "text": "他去干准噶尔，就是就是亲准战争，他准备打格尔丹。",
+            "start": 164.9,
+            "end": 169.64,
+            "align_score": 1.0,
+            "method": "asr_words",
+            "global_centrality": 0.562015,
+            "contribution": 0.00040507,
+            "gate": 0.4,
+            "contribution_gated": 0.00016203,
+            "centrality_norm": 0.162702,
+            "contribution_norm": 0.010467,
+            "fused_score": 0.056137,
+            "frame_pool_times": [
+              164.9,
+              167.27,
+              169.64,
+              145.9,
+              180.39,
+              152.315,
+              157.73,
+              163.145,
+              168.56,
+              173.975
+            ],
+            "frame_pool_sources": [
+              "sub_start",
+              "sub_mid",
+              "sub_end",
+              "seg_left_pad",
+              "seg_right_pad",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global"
+            ],
+            "visual_sim_max": 0.300663,
+            "visual_sim_norm": 0.667613,
+            "text_score_norm_for_fusion": 0.027934,
+            "final_score": 0.219838
+          },
+          {
+            "text": "这个时候格尔丹如果说和俄国人联手，清政府就麻烦了。",
+            "start": 169.64,
+            "end": 175.0,
+            "align_score": 0.9583,
+            "method": "asr_words",
+            "global_centrality": 0.644464,
+            "contribution": 0.00034821,
+            "gate": 1.0,
+            "contribution_gated": 0.00034821,
+            "centrality_norm": 0.60369,
+            "contribution_norm": 0.928849,
+            "fused_score": 0.831301,
+            "frame_pool_times": [
+              169.64,
+              172.32,
+              175.0,
+              145.9,
+              180.39,
+              152.315,
+              157.73,
+              163.145,
+              168.56,
+              173.975
+            ],
+            "frame_pool_sources": [
+              "sub_start",
+              "sub_mid",
+              "sub_end",
+              "seg_left_pad",
+              "seg_right_pad",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global"
+            ],
+            "visual_sim_max": 0.30857,
+            "visual_sim_norm": 0.828842,
+            "text_score_norm_for_fusion": 0.977825,
+            "final_score": 0.93313
+          },
+          {
+            "text": "对，所以这个时候双方其实都是心怀鬼胎的，你知道吧？",
+            "start": 175.0,
+            "end": 179.39,
+            "align_score": 0.9545,
+            "method": "asr_words",
+            "global_centrality": 0.61633,
+            "contribution": 0.0003686,
+            "gate": 0.942769,
+            "contribution_gated": 0.0003475,
+            "centrality_norm": 0.453214,
+            "contribution_norm": 0.925346,
+            "fused_score": 0.783706,
+            "frame_pool_times": [
+              175.0,
+              177.195,
+              179.39,
+              145.9,
+              180.39,
+              152.315,
+              157.73,
+              163.145,
+              168.56,
+              173.975
+            ],
+            "frame_pool_sources": [
+              "sub_start",
+              "sub_mid",
+              "sub_end",
+              "seg_left_pad",
+              "seg_right_pad",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global"
+            ],
+            "visual_sim_max": 0.275686,
+            "visual_sim_norm": 0.158281,
+            "text_score_norm_for_fusion": 0.919502,
+            "final_score": 0.691136
+          }
+        ],
+        "topk_key_sub_sentences": [
+          {
+            "rank": 1,
+            "sub_idx": 4,
+            "text": "这个时候格尔丹如果说和俄国人联手，清政府就麻烦了。",
+            "start": 169.64,
+            "end": 175.0,
+            "final_score": 0.93313,
+            "context_sentences": [
+              {
+                "role": "left_pad",
+                "sub_idx": 3,
+                "text": "他去干准噶尔，就是就是亲准战争，他准备打格尔丹。",
+                "start": 164.9,
+                "end": 169.64,
+                "final_score": 0.219838
+              },
+              {
+                "role": "right_pad",
+                "sub_idx": 5,
+                "text": "对，所以这个时候双方其实都是心怀鬼胎的，你知道吧？",
+                "start": 175.0,
+                "end": 179.39,
+                "final_score": 0.691136
+              }
+            ],
+            "frame_plan": [
+              {
+                "time": 169.64,
+                "source": "key_start"
+              },
+              {
+                "time": 172.32,
+                "source": "key_mid"
+              },
+              {
+                "time": 175.0,
+                "source": "key_end"
+              },
+              {
+                "time": 167.27,
+                "source": "left_pad_mid"
+              },
+              {
+                "time": 177.195,
+                "source": "right_pad_mid"
+              },
+              {
+                "time": 145.9,
+                "source": "clip_left_pad_3s"
+              },
+              {
+                "time": 180.39,
+                "source": "clip_right_pad_3s"
+              }
+            ]
+          },
+          {
+            "rank": 2,
+            "sub_idx": 1,
+            "text": "因为他急于要解决这个问题。",
+            "start": 156.33,
+            "end": 158.145,
+            "final_score": 0.871396,
+            "context_sentences": [
+              {
+                "role": "left_pad",
+                "sub_idx": 0,
+                "text": "所以传教士就掌握了这个信息，掌握的这个信息就对于掌握的底牌就知道他一定会让步，对不对？",
+                "start": 146.9,
+                "end": 156.33,
+                "final_score": 0.767186
+              },
+              {
+                "role": "right_pad",
+                "sub_idx": 2,
+                "text": "而且彼得大帝不知道的是，康熙此时也有同等的想法，他要去干谁？",
+                "start": 158.145,
+                "end": 164.585,
+                "final_score": 0.4698
+              }
+            ],
+            "frame_plan": [
+              {
+                "time": 156.33,
+                "source": "key_start"
+              },
+              {
+                "time": 157.238,
+                "source": "key_mid"
+              },
+              {
+                "time": 158.145,
+                "source": "key_end"
+              },
+              {
+                "time": 151.615,
+                "source": "left_pad_mid"
+              },
+              {
+                "time": 161.365,
+                "source": "right_pad_mid"
+              },
+              {
+                "time": 145.9,
+                "source": "clip_left_pad_3s"
+              },
+              {
+                "time": 180.39,
+                "source": "clip_right_pad_3s"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "start": 179.39,
+        "end": 211.42,
+        "text": "彼得？彼得大帝心怀鬼胎，康熙大帝也心怀鬼胎。所以整个谈判这两个淹没后的传教士在里边起着极为重要的作用。为什么？第一？第一，他们了解国际局势；第二，他们懂国际法；第三、整个谈判是由拉丁文的谈判。我们皇帝派出的两个大臣所图和童国刚，这都是皇帝的亲信的。童国刚是康熙的舅舅啊，但是他们既不懂拉丁文，也不懂国际法，更不知道彼得大帝为何人。",
+        "clip": {
+          "start": 176.39,
+          "end": 214.42,
+          "path": "time_clip/不懂拉丁文的清朝，是如何谈判成功的？#尼布楚条约 #清朝 #俄罗斯 #历史 #陈浩武/segment_0007.mp4"
+        },
+        "sub_sentences": [
+          "彼得？",
+          "彼得大帝心怀鬼胎，康熙大帝也心怀鬼胎。",
+          "所以整个谈判这两个淹没后的传教士在里边起着极为重要的作用。",
+          "为什么？",
+          "第一？",
+          "第一，他们了解国际局势；",
+          "第二，他们懂国际法；",
+          "第三、整个谈判是由拉丁文的谈判。",
+          "我们皇帝派出的两个大臣所图和童国刚，这都是皇帝的亲信的。",
+          "童国刚是康熙的舅舅啊，但是他们既不懂拉丁文，也不懂国际法，更不知道彼得大帝为何人。"
+        ],
+        "sub_sentences_with_ts": [
+          {
+            "text": "彼得？",
+            "start": 179.39,
+            "end": 179.73,
+            "align_score": 1.0,
+            "method": "asr_words",
+            "global_centrality": 0.588921,
+            "contribution": 0.00038749,
+            "gate": 0.612068,
+            "contribution_gated": 0.00023717,
+            "centrality_norm": 0.306615,
+            "contribution_norm": 0.381116,
+            "fused_score": 0.358766,
+            "frame_pool_times": [
+              179.39,
+              179.56,
+              179.73,
+              178.39,
+              212.42,
+              184.728,
+              190.067,
+              195.405,
+              200.743,
+              206.082
+            ],
+            "frame_pool_sources": [
+              "sub_start",
+              "sub_mid",
+              "sub_end",
+              "seg_left_pad",
+              "seg_right_pad",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global"
+            ],
+            "visual_sim_max": 0.275644,
+            "visual_sim_norm": 0.157437,
+            "text_score_norm_for_fusion": 0.398778,
+            "final_score": 0.326376
+          },
+          {
+            "text": "彼得大帝心怀鬼胎，康熙大帝也心怀鬼胎。",
+            "start": 179.73,
+            "end": 182.63,
+            "align_score": 1.0,
+            "method": "asr_words",
+            "global_centrality": 0.649155,
+            "contribution": 0.00034463,
+            "gate": 1.0,
+            "contribution_gated": 0.00034463,
+            "centrality_norm": 0.628781,
+            "contribution_norm": 0.911208,
+            "fused_score": 0.82648,
+            "frame_pool_times": [
+              179.73,
+              181.18,
+              182.63,
+              178.39,
+              212.42,
+              184.728,
+              190.067,
+              195.405,
+              200.743,
+              206.082
+            ],
+            "frame_pool_sources": [
+              "sub_start",
+              "sub_mid",
+              "sub_end",
+              "seg_left_pad",
+              "seg_right_pad",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global"
+            ],
+            "visual_sim_max": 0.302278,
+            "visual_sim_norm": 0.700536,
+            "text_score_norm_for_fusion": 0.971917,
+            "final_score": 0.890503
+          },
+          {
+            "text": "所以整个谈判这两个淹没后的传教士在里边起着极为重要的作用。",
+            "start": 183.99,
+            "end": 189.75,
+            "align_score": 1.0,
+            "method": "asr_words",
+            "global_centrality": 0.640842,
+            "contribution": 0.00035083,
+            "gate": 1.0,
+            "contribution_gated": 0.00035083,
+            "centrality_norm": 0.58432,
+            "contribution_norm": 0.941785,
+            "fused_score": 0.834546,
+            "frame_pool_times": [
+              183.99,
+              186.87,
+              189.75,
+              178.39,
+              212.42,
+              184.728,
+              190.067,
+              195.405,
+              200.743,
+              206.082
+            ],
+            "frame_pool_sources": [
+              "sub_start",
+              "sub_mid",
+              "sub_end",
+              "seg_left_pad",
+              "seg_right_pad",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global"
+            ],
+            "visual_sim_max": 0.295963,
+            "visual_sim_norm": 0.571774,
+            "text_score_norm_for_fusion": 0.981802,
+            "final_score": 0.858793
+          },
+          {
+            "text": "为什么？",
+            "start": 190.11,
+            "end": 190.55,
+            "align_score": 1.0,
+            "method": "asr_words",
+            "global_centrality": 0.584845,
+            "contribution": 0.00039011,
+            "gate": 0.562889,
+            "contribution_gated": 0.00021959,
+            "centrality_norm": 0.284814,
+            "contribution_norm": 0.294399,
+            "fused_score": 0.291524,
+            "frame_pool_times": [
+              190.11,
+              190.33,
+              190.55,
+              178.39,
+              212.42,
+              184.728,
+              190.067,
+              195.405,
+              200.743,
+              206.082
+            ],
+            "frame_pool_sources": [
+              "sub_start",
+              "sub_mid",
+              "sub_end",
+              "seg_left_pad",
+              "seg_right_pad",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global"
+            ],
+            "visual_sim_max": 0.304372,
+            "visual_sim_norm": 0.74325,
+            "text_score_norm_for_fusion": 0.316379,
+            "final_score": 0.44444
+          },
+          {
+            "text": "第一？",
+            "start": 190.55,
+            "end": 191.17,
+            "align_score": 1.0,
+            "method": "asr_words",
+            "global_centrality": 0.57023,
+            "contribution": 0.00039977,
+            "gate": 0.4,
+            "contribution_gated": 0.00015991,
+            "centrality_norm": 0.206642,
+            "contribution_norm": 0.0,
+            "fused_score": 0.061993,
+            "frame_pool_times": [
+              190.55,
+              190.86,
+              191.17,
+              178.39,
+              212.42,
+              184.728,
+              190.067,
+              195.405,
+              200.743,
+              206.082
+            ],
+            "frame_pool_sources": [
+              "sub_start",
+              "sub_mid",
+              "sub_end",
+              "seg_left_pad",
+              "seg_right_pad",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global"
+            ],
+            "visual_sim_max": 0.267924,
+            "visual_sim_norm": 0.0,
+            "text_score_norm_for_fusion": 0.03511,
+            "final_score": 0.024577
+          },
+          {
+            "text": "第一，他们了解国际局势；",
+            "start": 191.17,
+            "end": 192.67,
+            "align_score": 1.0,
+            "method": "asr_words",
+            "global_centrality": 0.678257,
+            "contribution": 0.00032234,
+            "gate": 1.0,
+            "contribution_gated": 0.00032234,
+            "centrality_norm": 0.784437,
+            "contribution_norm": 0.801247,
+            "fused_score": 0.796204,
+            "frame_pool_times": [
+              191.17,
+              191.92,
+              192.67,
+              178.39,
+              212.42,
+              184.728,
+              190.067,
+              195.405,
+              200.743,
+              206.082
+            ],
+            "frame_pool_sources": [
+              "sub_start",
+              "sub_mid",
+              "sub_end",
+              "seg_left_pad",
+              "seg_right_pad",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global"
+            ],
+            "visual_sim_max": 0.27786,
+            "visual_sim_norm": 0.202624,
+            "text_score_norm_for_fusion": 0.934817,
+            "final_score": 0.715159
+          },
+          {
+            "text": "第二，他们懂国际法；",
+            "start": 193.19,
+            "end": 194.79,
+            "align_score": 1.0,
+            "method": "asr_words",
+            "global_centrality": 0.639043,
+            "contribution": 0.00035232,
+            "gate": 1.0,
+            "contribution_gated": 0.00035232,
+            "centrality_norm": 0.574697,
+            "contribution_norm": 0.949136,
+            "fused_score": 0.836804,
+            "frame_pool_times": [
+              193.19,
+              193.99,
+              194.79,
+              178.39,
+              212.42,
+              184.728,
+              190.067,
+              195.405,
+              200.743,
+              206.082
+            ],
+            "frame_pool_sources": [
+              "sub_start",
+              "sub_mid",
+              "sub_end",
+              "seg_left_pad",
+              "seg_right_pad",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global"
+            ],
+            "visual_sim_max": 0.291546,
+            "visual_sim_norm": 0.481692,
+            "text_score_norm_for_fusion": 0.984568,
+            "final_score": 0.833706
+          },
+          {
+            "text": "第三、整个谈判是由拉丁文的谈判。",
+            "start": 195.31,
+            "end": 198.01,
+            "align_score": 1.0,
+            "method": "asr_words",
+            "global_centrality": 0.61161,
+            "contribution": 0.00037199,
+            "gate": 0.885813,
+            "contribution_gated": 0.00032952,
+            "centrality_norm": 0.427965,
+            "contribution_norm": 0.836635,
+            "fused_score": 0.714034,
+            "frame_pool_times": [
+              195.31,
+              196.66,
+              198.01,
+              178.39,
+              212.42,
+              184.728,
+              190.067,
+              195.405,
+              200.743,
+              206.082
+            ],
+            "frame_pool_sources": [
+              "sub_start",
+              "sub_mid",
+              "sub_end",
+              "seg_left_pad",
+              "seg_right_pad",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global"
+            ],
+            "visual_sim_max": 0.304295,
+            "visual_sim_norm": 0.741678,
+            "text_score_norm_for_fusion": 0.834125,
+            "final_score": 0.806391
+          },
+          {
+            "text": "我们皇帝派出的两个大臣所图和童国刚，这都是皇帝的亲信的。",
+            "start": 198.01,
+            "end": 203.84,
+            "align_score": 0.963,
+            "method": "asr_words",
+            "global_centrality": 0.545649,
+            "contribution": 0.00041521,
+            "gate": 0.4,
+            "contribution_gated": 0.00016608,
+            "centrality_norm": 0.075171,
+            "contribution_norm": 0.03046,
+            "fused_score": 0.043873,
+            "frame_pool_times": [
+              198.01,
+              200.925,
+              203.84,
+              178.39,
+              212.42,
+              184.728,
+              190.067,
+              195.405,
+              200.743,
+              206.082
+            ],
+            "frame_pool_sources": [
+              "sub_start",
+              "sub_mid",
+              "sub_end",
+              "seg_left_pad",
+              "seg_right_pad",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global"
+            ],
+            "visual_sim_max": 0.309994,
+            "visual_sim_norm": 0.85788,
+            "text_score_norm_for_fusion": 0.012906,
+            "final_score": 0.266398
+          },
+          {
+            "text": "童国刚是康熙的舅舅啊，但是他们既不懂拉丁文，也不懂国际法，更不知道彼得大帝为何人。",
+            "start": 203.84,
+            "end": 211.42,
+            "align_score": 0.9867,
+            "method": "asr_words",
+            "global_centrality": 0.566436,
+            "contribution": 0.00040233,
+            "gate": 0.4,
+            "contribution_gated": 0.00016093,
+            "centrality_norm": 0.186352,
+            "contribution_norm": 0.005057,
+            "fused_score": 0.059445,
+            "frame_pool_times": [
+              203.84,
+              207.63,
+              211.42,
+              178.39,
+              212.42,
+              184.728,
+              190.067,
+              195.405,
+              200.743,
+              206.082
+            ],
+            "frame_pool_sources": [
+              "sub_start",
+              "sub_mid",
+              "sub_end",
+              "seg_left_pad",
+              "seg_right_pad",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global"
+            ],
+            "visual_sim_max": 0.295049,
+            "visual_sim_norm": 0.553129,
+            "text_score_norm_for_fusion": 0.031988,
+            "final_score": 0.18833
+          }
+        ],
+        "topk_key_sub_sentences": [
+          {
+            "rank": 1,
+            "sub_idx": 1,
+            "text": "彼得大帝心怀鬼胎，康熙大帝也心怀鬼胎。",
+            "start": 179.73,
+            "end": 182.63,
+            "final_score": 0.890503,
+            "context_sentences": [
+              {
+                "role": "left_pad",
+                "sub_idx": 0,
+                "text": "彼得？",
+                "start": 179.39,
+                "end": 179.73,
+                "final_score": 0.326376
+              },
+              {
+                "role": "right_pad",
+                "sub_idx": 2,
+                "text": "所以整个谈判这两个淹没后的传教士在里边起着极为重要的作用。",
+                "start": 183.99,
+                "end": 189.75,
+                "final_score": 0.858793
+              }
+            ],
+            "frame_plan": [
+              {
+                "time": 179.73,
+                "source": "key_start"
+              },
+              {
+                "time": 181.18,
+                "source": "key_mid"
+              },
+              {
+                "time": 182.63,
+                "source": "key_end"
+              },
+              {
+                "time": 179.56,
+                "source": "left_pad_mid"
+              },
+              {
+                "time": 186.87,
+                "source": "right_pad_mid"
+              },
+              {
+                "time": 178.39,
+                "source": "clip_left_pad_3s"
+              },
+              {
+                "time": 212.42,
+                "source": "clip_right_pad_3s"
+              }
+            ]
+          },
+          {
+            "rank": 2,
+            "sub_idx": 2,
+            "text": "所以整个谈判这两个淹没后的传教士在里边起着极为重要的作用。",
+            "start": 183.99,
+            "end": 189.75,
+            "final_score": 0.858793,
+            "context_sentences": [
+              {
+                "role": "left_pad",
+                "sub_idx": 1,
+                "text": "彼得大帝心怀鬼胎，康熙大帝也心怀鬼胎。",
+                "start": 179.73,
+                "end": 182.63,
+                "final_score": 0.890503
+              },
+              {
+                "role": "right_pad",
+                "sub_idx": 3,
+                "text": "为什么？",
+                "start": 190.11,
+                "end": 190.55,
+                "final_score": 0.44444
+              }
+            ],
+            "frame_plan": [
+              {
+                "time": 183.99,
+                "source": "key_start"
+              },
+              {
+                "time": 186.87,
+                "source": "key_mid"
+              },
+              {
+                "time": 189.75,
+                "source": "key_end"
+              },
+              {
+                "time": 181.18,
+                "source": "left_pad_mid"
+              },
+              {
+                "time": 190.33,
+                "source": "right_pad_mid"
+              },
+              {
+                "time": 178.39,
+                "source": "clip_left_pad_3s"
+              },
+              {
+                "time": 212.42,
+                "source": "clip_right_pad_3s"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "start": 211.84,
+        "end": 230.115,
+        "text": "所以整个谈判其实是这个颜某辉的这些传教士在底下看吧，就是两方西方头脑下有一个对决，对的尼布楚。所以一部分条约的签订了，严格地讲是让这个耶睦会的这些传教士起到非常大的作用。",
+        "clip": {
+          "start": 208.84,
+          "end": 233.115,
+          "path": "time_clip/不懂拉丁文的清朝，是如何谈判成功的？#尼布楚条约 #清朝 #俄罗斯 #历史 #陈浩武/segment_0008.mp4"
+        },
+        "sub_sentences": [
+          "所以整个谈判其实是这个颜某辉的这些传教士在底下看吧，就是两方西方头脑下有一个对决，对的尼布楚。",
+          "所以一部分条约的签订了，严格地讲是让这个耶睦会的这些传教士起到非常大的作用。"
+        ],
+        "sub_sentences_with_ts": [
+          {
+            "text": "所以整个谈判其实是这个颜某辉的这些传教士在底下看吧，就是两方西方头脑下有一个对决，对的尼布楚。",
+            "start": 211.84,
+            "end": 221.7,
+            "align_score": 1.0,
+            "method": "asr_words",
+            "global_centrality": 0.697684,
+            "contribution": 0.00030673,
+            "gate": 1.0,
+            "contribution_gated": 0.00030673,
+            "centrality_norm": 0.888345,
+            "contribution_norm": 0.724215,
+            "fused_score": 0.773454,
+            "frame_pool_times": [
+              211.84,
+              216.77,
+              221.7,
+              210.84,
+              231.115,
+              214.886,
+              217.932,
+              220.978,
+              224.023,
+              227.069
+            ],
+            "frame_pool_sources": [
+              "sub_start",
+              "sub_mid",
+              "sub_end",
+              "seg_left_pad",
+              "seg_right_pad",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global"
+            ],
+            "visual_sim_max": 0.300705,
+            "visual_sim_norm": 0.668468,
+            "text_score_norm_for_fusion": 0.906939,
+            "final_score": 0.835398
+          },
+          {
+            "text": "所以一部分条约的签订了，严格地讲是让这个耶睦会的这些传教士起到非常大的作用。",
+            "start": 221.7,
+            "end": 230.115,
+            "align_score": 0.973,
+            "method": "asr_words",
+            "global_centrality": 0.668264,
+            "contribution": 0.00033027,
+            "gate": 1.0,
+            "contribution_gated": 0.00033027,
+            "centrality_norm": 0.730988,
+            "contribution_norm": 0.84035,
+            "fused_score": 0.807542,
+            "frame_pool_times": [
+              221.7,
+              225.907,
+              230.115,
+              210.84,
+              231.115,
+              214.886,
+              217.932,
+              220.978,
+              224.023,
+              227.069
+            ],
+            "frame_pool_sources": [
+              "sub_start",
+              "sub_mid",
+              "sub_end",
+              "seg_left_pad",
+              "seg_right_pad",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global"
+            ],
+            "visual_sim_max": 0.28881,
+            "visual_sim_norm": 0.425916,
+            "text_score_norm_for_fusion": 0.948711,
+            "final_score": 0.791872
+          }
+        ],
+        "topk_key_sub_sentences": [
+          {
+            "rank": 1,
+            "sub_idx": 0,
+            "text": "所以整个谈判其实是这个颜某辉的这些传教士在底下看吧，就是两方西方头脑下有一个对决，对的尼布楚。",
+            "start": 211.84,
+            "end": 221.7,
+            "final_score": 0.835398,
+            "context_sentences": [
+              {
+                "role": "right_pad",
+                "sub_idx": 1,
+                "text": "所以一部分条约的签订了，严格地讲是让这个耶睦会的这些传教士起到非常大的作用。",
+                "start": 221.7,
+                "end": 230.115,
+                "final_score": 0.791872
+              }
+            ],
+            "frame_plan": [
+              {
+                "time": 211.84,
+                "source": "key_start"
+              },
+              {
+                "time": 216.77,
+                "source": "key_mid"
+              },
+              {
+                "time": 221.7,
+                "source": "key_end"
+              },
+              {
+                "time": 225.907,
+                "source": "right_pad_mid"
+              },
+              {
+                "time": 210.84,
+                "source": "clip_left_pad_3s"
+              },
+              {
+                "time": 231.115,
+                "source": "clip_right_pad_3s"
+              }
+            ]
+          },
+          {
+            "rank": 2,
+            "sub_idx": 1,
+            "text": "所以一部分条约的签订了，严格地讲是让这个耶睦会的这些传教士起到非常大的作用。",
+            "start": 221.7,
+            "end": 230.115,
+            "final_score": 0.791872,
+            "context_sentences": [
+              {
+                "role": "left_pad",
+                "sub_idx": 0,
+                "text": "所以整个谈判其实是这个颜某辉的这些传教士在底下看吧，就是两方西方头脑下有一个对决，对的尼布楚。",
+                "start": 211.84,
+                "end": 221.7,
+                "final_score": 0.835398
+              }
+            ],
+            "frame_plan": [
+              {
+                "time": 221.7,
+                "source": "key_start"
+              },
+              {
+                "time": 225.907,
+                "source": "key_mid"
+              },
+              {
+                "time": 230.115,
+                "source": "key_end"
+              },
+              {
+                "time": 216.77,
+                "source": "left_pad_mid"
+              },
+              {
+                "time": 210.84,
+                "source": "clip_left_pad_3s"
+              },
+              {
+                "time": 231.115,
+                "source": "clip_right_pad_3s"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "start": 230.115,
+        "end": 262.075,
+        "text": "就是在我们这边历史教学中认为尼布楚条约是中俄之间第一个平等条约，但是你要知道在大俄他们认为这是一个不平等条约，他们认为在这个条约中大鹅是吃了大亏的，他们想要拿到的就是我们今天叫黑龙江，他们叫做阿莫尔河对吧，这样一条界河的目标是远远没有达到的。当然限于当时的国力来讲，这个康熙时代的中国这个国力并不弱，所以他也未必做得到，所以谈判谈成了这种局面。",
+        "clip": {
+          "start": 227.115,
+          "end": 265.075,
+          "path": "time_clip/不懂拉丁文的清朝，是如何谈判成功的？#尼布楚条约 #清朝 #俄罗斯 #历史 #陈浩武/segment_0009.mp4"
+        },
+        "sub_sentences": [
+          "就是在我们这边历史教学中认为尼布楚条约是中俄之间第一个平等条约，但是你要知道在大俄他们认为这是一个不平等条约，他们认为在这个条约中大鹅是吃了大亏的，他们想要拿到的就是我们今天叫黑龙江，他们叫做阿莫尔河对吧，这样一条界河的目标是远远没有达到的。",
+          "当然限于当时的国力来讲，这个康熙时代的中国这个国力并不弱，所以他也未必做得到，所以谈判谈成了这种局面。"
+        ],
+        "sub_sentences_with_ts": [
+          {
+            "text": "就是在我们这边历史教学中认为尼布楚条约是中俄之间第一个平等条约，但是你要知道在大俄他们认为这是一个不平等条约，他们认为在这个条约中大鹅是吃了大亏的，他们想要拿到的就是我们今天叫黑龙江，他们叫做阿莫尔河对吧，这样一条界河的目标是远远没有达到的。",
+            "start": 230.115,
+            "end": 254.22,
+            "align_score": 0.987,
+            "method": "asr_words",
+            "global_centrality": 0.624878,
+            "contribution": 0.0003624,
+            "gate": 1.0,
+            "contribution_gated": 0.0003624,
+            "centrality_norm": 0.498931,
+            "contribution_norm": 0.998824,
+            "fused_score": 0.848856,
+            "frame_pool_times": [
+              230.115,
+              242.168,
+              254.22,
+              229.115,
+              263.075,
+              235.442,
+              240.768,
+              246.095,
+              251.422,
+              256.748
+            ],
+            "frame_pool_sources": [
+              "sub_start",
+              "sub_mid",
+              "sub_end",
+              "seg_left_pad",
+              "seg_right_pad",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global"
+            ],
+            "visual_sim_max": 0.304607,
+            "visual_sim_norm": 0.748026,
+            "text_score_norm_for_fusion": 0.999337,
+            "final_score": 0.923944
+          },
+          {
+            "text": "当然限于当时的国力来讲，这个康熙时代的中国这个国力并不弱，所以他也未必做得到，所以谈判谈成了这种局面。",
+            "start": 254.22,
+            "end": 262.075,
+            "align_score": 0.9691,
+            "method": "asr_words",
+            "global_centrality": 0.693174,
+            "contribution": 0.00031048,
+            "gate": 1.0,
+            "contribution_gated": 0.00031048,
+            "centrality_norm": 0.864221,
+            "contribution_norm": 0.742738,
+            "fused_score": 0.779183,
+            "frame_pool_times": [
+              254.22,
+              258.147,
+              262.075,
+              229.115,
+              263.075,
+              235.442,
+              240.768,
+              246.095,
+              251.422,
+              256.748
+            ],
+            "frame_pool_sources": [
+              "sub_start",
+              "sub_mid",
+              "sub_end",
+              "seg_left_pad",
+              "seg_right_pad",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global"
+            ],
+            "visual_sim_max": 0.283616,
+            "visual_sim_norm": 0.319988,
+            "text_score_norm_for_fusion": 0.913959,
+            "final_score": 0.735768
+          }
+        ],
+        "topk_key_sub_sentences": [
+          {
+            "rank": 1,
+            "sub_idx": 0,
+            "text": "就是在我们这边历史教学中认为尼布楚条约是中俄之间第一个平等条约，但是你要知道在大俄他们认为这是一个不平等条约，他们认为在这个条约中大鹅是吃了大亏的，他们想要拿到的就是我们今天叫黑龙江，他们叫做阿莫尔河对吧，这样一条界河的目标是远远没有达到的。",
+            "start": 230.115,
+            "end": 254.22,
+            "final_score": 0.923944,
+            "context_sentences": [
+              {
+                "role": "right_pad",
+                "sub_idx": 1,
+                "text": "当然限于当时的国力来讲，这个康熙时代的中国这个国力并不弱，所以他也未必做得到，所以谈判谈成了这种局面。",
+                "start": 254.22,
+                "end": 262.075,
+                "final_score": 0.735768
+              }
+            ],
+            "frame_plan": [
+              {
+                "time": 230.115,
+                "source": "key_start"
+              },
+              {
+                "time": 242.168,
+                "source": "key_mid"
+              },
+              {
+                "time": 254.22,
+                "source": "key_end"
+              },
+              {
+                "time": 258.147,
+                "source": "right_pad_mid"
+              },
+              {
+                "time": 229.115,
+                "source": "clip_left_pad_3s"
+              },
+              {
+                "time": 263.075,
+                "source": "clip_right_pad_3s"
+              }
+            ]
+          },
+          {
+            "rank": 2,
+            "sub_idx": 1,
+            "text": "当然限于当时的国力来讲，这个康熙时代的中国这个国力并不弱，所以他也未必做得到，所以谈判谈成了这种局面。",
+            "start": 254.22,
+            "end": 262.075,
+            "final_score": 0.735768,
+            "context_sentences": [
+              {
+                "role": "left_pad",
+                "sub_idx": 0,
+                "text": "就是在我们这边历史教学中认为尼布楚条约是中俄之间第一个平等条约，但是你要知道在大俄他们认为这是一个不平等条约，他们认为在这个条约中大鹅是吃了大亏的，他们想要拿到的就是我们今天叫黑龙江，他们叫做阿莫尔河对吧，这样一条界河的目标是远远没有达到的。",
+                "start": 230.115,
+                "end": 254.22,
+                "final_score": 0.923944
+              }
+            ],
+            "frame_plan": [
+              {
+                "time": 254.22,
+                "source": "key_start"
+              },
+              {
+                "time": 258.147,
+                "source": "key_mid"
+              },
+              {
+                "time": 262.075,
+                "source": "key_end"
+              },
+              {
+                "time": 242.168,
+                "source": "left_pad_mid"
+              },
+              {
+                "time": 229.115,
+                "source": "clip_left_pad_3s"
+              },
+              {
+                "time": 263.075,
+                "source": "clip_right_pad_3s"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "start": 262.075,
+        "end": 295.84,
+        "text": "但是我同时也注意到，当时大鹅在北京也是有这个传统教室的，然后向大鹅输出了很多北京、朝鲜的情报。所以我们看到一场历史性的划定边界的谈判背后有这样一场这个以传教士为代表的暗战，我觉得也是历史非常这个精彩和吊诡的地方。而又牵涉到欧洲大陆、中国与准噶尔等地的这种国际国际格局的变化。陈老师呢他人生走过了八十多个国家，阅历非常丰富，而且读书破万卷。",
+        "clip": {
+          "start": 259.075,
+          "end": 298.84,
+          "path": "time_clip/不懂拉丁文的清朝，是如何谈判成功的？#尼布楚条约 #清朝 #俄罗斯 #历史 #陈浩武/segment_0010.mp4"
+        },
+        "sub_sentences": [
+          "但是我同时也注意到，当时大鹅在北京也是有这个传统教室的，然后向大鹅输出了很多北京、朝鲜的情报。",
+          "所以我们看到一场历史性的划定边界的谈判背后有这样一场这个以传教士为代表的暗战，我觉得也是历史非常这个精彩和吊诡的地方。",
+          "而又牵涉到欧洲大陆、中国与准噶尔等地的这种国际国际格局的变化。",
+          "陈老师呢他人生走过了八十多个国家，阅历非常丰富，而且读书破万卷。"
+        ],
+        "sub_sentences_with_ts": [
+          {
+            "text": "但是我同时也注意到，当时大鹅在北京也是有这个传统教室的，然后向大鹅输出了很多北京、朝鲜的情报。",
+            "start": 262.075,
+            "end": 271.01,
+            "align_score": 0.9556,
+            "method": "asr_words",
+            "global_centrality": 0.573017,
+            "contribution": 0.00039792,
+            "gate": 0.420178,
+            "contribution_gated": 0.0001672,
+            "centrality_norm": 0.22155,
+            "contribution_norm": 0.035961,
+            "fused_score": 0.091638,
+            "frame_pool_times": [
+              262.075,
+              266.543,
+              271.01,
+              261.075,
+              296.84,
+              267.702,
+              273.33,
+              278.957,
+              284.585,
+              290.212
+            ],
+            "frame_pool_sources": [
+              "sub_start",
+              "sub_mid",
+              "sub_end",
+              "seg_left_pad",
+              "seg_right_pad",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global"
+            ],
+            "visual_sim_max": 0.292999,
+            "visual_sim_norm": 0.511323,
+            "text_score_norm_for_fusion": 0.071437,
+            "final_score": 0.203403
+          },
+          {
+            "text": "所以我们看到一场历史性的划定边界的谈判背后有这样一场这个以传教士为代表的暗战，我觉得也是历史非常这个精彩和吊诡的地方。",
+            "start": 271.01,
+            "end": 282.57,
+            "align_score": 0.9649,
+            "method": "asr_words",
+            "global_centrality": 0.71856,
+            "contribution": 0.00028944,
+            "gate": 1.0,
+            "contribution_gated": 0.00028944,
+            "centrality_norm": 1.0,
+            "contribution_norm": 0.638951,
+            "fused_score": 0.747266,
+            "frame_pool_times": [
+              271.01,
+              276.79,
+              282.57,
+              261.075,
+              296.84,
+              267.702,
+              273.33,
+              278.957,
+              284.585,
+              290.212
+            ],
+            "frame_pool_sources": [
+              "sub_start",
+              "sub_mid",
+              "sub_end",
+              "seg_left_pad",
+              "seg_right_pad",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global"
+            ],
+            "visual_sim_max": 0.28895,
+            "visual_sim_norm": 0.428765,
+            "text_score_norm_for_fusion": 0.874848,
+            "final_score": 0.741023
+          },
+          {
+            "text": "而又牵涉到欧洲大陆、中国与准噶尔等地的这种国际国际格局的变化。",
+            "start": 282.57,
+            "end": 288.68,
+            "align_score": 0.9667,
+            "method": "asr_words",
+            "global_centrality": 0.696379,
+            "contribution": 0.0003078,
+            "gate": 1.0,
+            "contribution_gated": 0.0003078,
+            "centrality_norm": 0.881365,
+            "contribution_norm": 0.729507,
+            "fused_score": 0.775065,
+            "frame_pool_times": [
+              282.57,
+              285.625,
+              288.68,
+              261.075,
+              296.84,
+              267.702,
+              273.33,
+              278.957,
+              284.585,
+              290.212
+            ],
+            "frame_pool_sources": [
+              "sub_start",
+              "sub_mid",
+              "sub_end",
+              "seg_left_pad",
+              "seg_right_pad",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global"
+            ],
+            "visual_sim_max": 0.280883,
+            "visual_sim_norm": 0.264259,
+            "text_score_norm_for_fusion": 0.908913,
+            "final_score": 0.715517
+          },
+          {
+            "text": "陈老师呢他人生走过了八十多个国家，阅历非常丰富，而且读书破万卷。",
+            "start": 289.16,
+            "end": 295.84,
+            "align_score": 1.0,
+            "method": "asr_words",
+            "global_centrality": 0.641622,
+            "contribution": 0.00035036,
+            "gate": 1.0,
+            "contribution_gated": 0.00035036,
+            "centrality_norm": 0.588492,
+            "contribution_norm": 0.939433,
+            "fused_score": 0.834151,
+            "frame_pool_times": [
+              289.16,
+              292.5,
+              295.84,
+              261.075,
+              296.84,
+              267.702,
+              273.33,
+              278.957,
+              284.585,
+              290.212
+            ],
+            "frame_pool_sources": [
+              "sub_start",
+              "sub_mid",
+              "sub_end",
+              "seg_left_pad",
+              "seg_right_pad",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global"
+            ],
+            "visual_sim_max": 0.288697,
+            "visual_sim_norm": 0.4236,
+            "text_score_norm_for_fusion": 0.981318,
+            "final_score": 0.814002
+          }
+        ],
+        "topk_key_sub_sentences": [
+          {
+            "rank": 1,
+            "sub_idx": 3,
+            "text": "陈老师呢他人生走过了八十多个国家，阅历非常丰富，而且读书破万卷。",
+            "start": 289.16,
+            "end": 295.84,
+            "final_score": 0.814002,
+            "context_sentences": [
+              {
+                "role": "left_pad",
+                "sub_idx": 2,
+                "text": "而又牵涉到欧洲大陆、中国与准噶尔等地的这种国际国际格局的变化。",
+                "start": 282.57,
+                "end": 288.68,
+                "final_score": 0.715517
+              }
+            ],
+            "frame_plan": [
+              {
+                "time": 289.16,
+                "source": "key_start"
+              },
+              {
+                "time": 292.5,
+                "source": "key_mid"
+              },
+              {
+                "time": 295.84,
+                "source": "key_end"
+              },
+              {
+                "time": 285.625,
+                "source": "left_pad_mid"
+              },
+              {
+                "time": 261.075,
+                "source": "clip_left_pad_3s"
+              },
+              {
+                "time": 296.84,
+                "source": "clip_right_pad_3s"
+              }
+            ]
+          },
+          {
+            "rank": 2,
+            "sub_idx": 1,
+            "text": "所以我们看到一场历史性的划定边界的谈判背后有这样一场这个以传教士为代表的暗战，我觉得也是历史非常这个精彩和吊诡的地方。",
+            "start": 271.01,
+            "end": 282.57,
+            "final_score": 0.741023,
+            "context_sentences": [
+              {
+                "role": "left_pad",
+                "sub_idx": 0,
+                "text": "但是我同时也注意到，当时大鹅在北京也是有这个传统教室的，然后向大鹅输出了很多北京、朝鲜的情报。",
+                "start": 262.075,
+                "end": 271.01,
+                "final_score": 0.203403
+              },
+              {
+                "role": "right_pad",
+                "sub_idx": 2,
+                "text": "而又牵涉到欧洲大陆、中国与准噶尔等地的这种国际国际格局的变化。",
+                "start": 282.57,
+                "end": 288.68,
+                "final_score": 0.715517
+              }
+            ],
+            "frame_plan": [
+              {
+                "time": 271.01,
+                "source": "key_start"
+              },
+              {
+                "time": 276.79,
+                "source": "key_mid"
+              },
+              {
+                "time": 282.57,
+                "source": "key_end"
+              },
+              {
+                "time": 266.543,
+                "source": "left_pad_mid"
+              },
+              {
+                "time": 285.625,
+                "source": "right_pad_mid"
+              },
+              {
+                "time": 261.075,
+                "source": "clip_left_pad_3s"
+              },
+              {
+                "time": 296.84,
+                "source": "clip_right_pad_3s"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "start": 295.85,
+        "end": 321.34,
+        "text": "陈老师这个最新推出来的朋友圈里面，有陈老师历次直播最精彩内容的回放，而且素材是持续更新的。第二个呢，在这个朋友圈里面是一次线上的旅行圈。我们可以看到陈浩武老师在八十多个国家游历过程中，在文明的发生地讲解文明那些精彩的内容，然后有一次线上的一起环游世界的旅程。",
+        "clip": {
+          "start": 292.85,
+          "end": 324.34,
+          "path": "time_clip/不懂拉丁文的清朝，是如何谈判成功的？#尼布楚条约 #清朝 #俄罗斯 #历史 #陈浩武/segment_0011.mp4"
+        },
+        "sub_sentences": [
+          "陈老师这个最新推出来的朋友圈里面，有陈老师历次直播最精彩内容的回放，而且素材是持续更新的。",
+          "第二个呢，在这个朋友圈里面是一次线上的旅行圈。",
+          "我们可以看到陈浩武老师在八十多个国家游历过程中，在文明的发生地讲解文明那些精彩的内容，然后有一次线上的一起环游世界的旅程。"
+        ],
+        "sub_sentences_with_ts": [
+          {
+            "text": "陈老师这个最新推出来的朋友圈里面，有陈老师历次直播最精彩内容的回放，而且素材是持续更新的。",
+            "start": 295.85,
+            "end": 304.91,
+            "align_score": 1.0,
+            "method": "asr_words",
+            "global_centrality": 0.532587,
+            "contribution": 0.00042343,
+            "gate": 0.4,
+            "contribution_gated": 0.00016937,
+            "centrality_norm": 0.005303,
+            "contribution_norm": 0.046689,
+            "fused_score": 0.034274,
+            "frame_pool_times": [
+              295.85,
+              300.38,
+              304.91,
+              294.85,
+              322.34,
+              300.098,
+              304.347,
+              308.595,
+              312.843,
+              317.092
+            ],
+            "frame_pool_sources": [
+              "sub_start",
+              "sub_mid",
+              "sub_end",
+              "seg_left_pad",
+              "seg_right_pad",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global"
+            ],
+            "visual_sim_max": 0.299223,
+            "visual_sim_norm": 0.638248,
+            "text_score_norm_for_fusion": 0.001143,
+            "final_score": 0.192275
+          },
+          {
+            "text": "第二个呢，在这个朋友圈里面是一次线上的旅行圈。",
+            "start": 304.91,
+            "end": 308.79,
+            "align_score": 0.9545,
+            "method": "asr_words",
+            "global_centrality": 0.605527,
+            "contribution": 0.00037611,
+            "gate": 0.812428,
+            "contribution_gated": 0.00030556,
+            "centrality_norm": 0.395434,
+            "contribution_norm": 0.718458,
+            "fused_score": 0.62155,
+            "frame_pool_times": [
+              304.91,
+              306.85,
+              308.79,
+              294.85,
+              322.34,
+              300.098,
+              304.347,
+              308.595,
+              312.843,
+              317.092
+            ],
+            "frame_pool_sources": [
+              "sub_start",
+              "sub_mid",
+              "sub_end",
+              "seg_left_pad",
+              "seg_right_pad",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global"
+            ],
+            "visual_sim_max": 0.316963,
+            "visual_sim_norm": 1.0,
+            "text_score_norm_for_fusion": 0.720795,
+            "final_score": 0.804556
+          },
+          {
+            "text": "我们可以看到陈浩武老师在八十多个国家游历过程中，在文明的发生地讲解文明那些精彩的内容，然后有一次线上的一起环游世界的旅程。",
+            "start": 308.8,
+            "end": 321.34,
+            "align_score": 1.0,
+            "method": "asr_words",
+            "global_centrality": 0.568171,
+            "contribution": 0.00040114,
+            "gate": 0.4,
+            "contribution_gated": 0.00016046,
+            "centrality_norm": 0.195628,
+            "contribution_norm": 0.002705,
+            "fused_score": 0.060582,
+            "frame_pool_times": [
+              308.8,
+              315.07,
+              321.34,
+              294.85,
+              322.34,
+              300.098,
+              304.347,
+              308.595,
+              312.843,
+              317.092
+            ],
+            "frame_pool_sources": [
+              "sub_start",
+              "sub_mid",
+              "sub_end",
+              "seg_left_pad",
+              "seg_right_pad",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global"
+            ],
+            "visual_sim_max": 0.31282,
+            "visual_sim_norm": 0.915511,
+            "text_score_norm_for_fusion": 0.033381,
+            "final_score": 0.29802
+          }
+        ],
+        "topk_key_sub_sentences": [
+          {
+            "rank": 1,
+            "sub_idx": 1,
+            "text": "第二个呢，在这个朋友圈里面是一次线上的旅行圈。",
+            "start": 304.91,
+            "end": 308.79,
+            "final_score": 0.804556,
+            "context_sentences": [
+              {
+                "role": "left_pad",
+                "sub_idx": 0,
+                "text": "陈老师这个最新推出来的朋友圈里面，有陈老师历次直播最精彩内容的回放，而且素材是持续更新的。",
+                "start": 295.85,
+                "end": 304.91,
+                "final_score": 0.192275
+              },
+              {
+                "role": "right_pad",
+                "sub_idx": 2,
+                "text": "我们可以看到陈浩武老师在八十多个国家游历过程中，在文明的发生地讲解文明那些精彩的内容，然后有一次线上的一起环游世界的旅程。",
+                "start": 308.8,
+                "end": 321.34,
+                "final_score": 0.29802
+              }
+            ],
+            "frame_plan": [
+              {
+                "time": 304.91,
+                "source": "key_start"
+              },
+              {
+                "time": 306.85,
+                "source": "key_mid"
+              },
+              {
+                "time": 308.79,
+                "source": "key_end"
+              },
+              {
+                "time": 300.38,
+                "source": "left_pad_mid"
+              },
+              {
+                "time": 315.07,
+                "source": "right_pad_mid"
+              },
+              {
+                "time": 294.85,
+                "source": "clip_left_pad_3s"
+              },
+              {
+                "time": 322.34,
+                "source": "clip_right_pad_3s"
+              }
+            ]
+          },
+          {
+            "rank": 2,
+            "sub_idx": 2,
+            "text": "我们可以看到陈浩武老师在八十多个国家游历过程中，在文明的发生地讲解文明那些精彩的内容，然后有一次线上的一起环游世界的旅程。",
+            "start": 308.8,
+            "end": 321.34,
+            "final_score": 0.29802,
+            "context_sentences": [
+              {
+                "role": "left_pad",
+                "sub_idx": 1,
+                "text": "第二个呢，在这个朋友圈里面是一次线上的旅行圈。",
+                "start": 304.91,
+                "end": 308.79,
+                "final_score": 0.804556
+              }
+            ],
+            "frame_plan": [
+              {
+                "time": 308.8,
+                "source": "key_start"
+              },
+              {
+                "time": 315.07,
+                "source": "key_mid"
+              },
+              {
+                "time": 321.34,
+                "source": "key_end"
+              },
+              {
+                "time": 306.85,
+                "source": "left_pad_mid"
+              },
+              {
+                "time": 294.85,
+                "source": "clip_left_pad_3s"
+              },
+              {
+                "time": 322.34,
+                "source": "clip_right_pad_3s"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "start": 321.35,
+        "end": 348.77,
+        "text": "第三个呢就是在这个朋友圈里面有陈老师生平结交的很多著名的学者、著名的好友，和大家交流，又能近距离的跟中国最优秀的学者请教整个朋友圈的课程呢，我们是每天一块钱，你可以加入到一个高质量的朋友圈。我们经常说人生说到底其实就是混一个高质量的朋友圈，所以我也欢迎大家能够加入到一个共同的朋友圈里面。",
+        "clip": {
+          "start": 318.35,
+          "end": 351.77,
+          "path": "time_clip/不懂拉丁文的清朝，是如何谈判成功的？#尼布楚条约 #清朝 #俄罗斯 #历史 #陈浩武/segment_0012.mp4"
+        },
+        "sub_sentences": [
+          "第三个呢就是在这个朋友圈里面有陈老师生平结交的很多著名的学者、著名的好友，和大家交流，又能近距离的跟中国最优秀的学者请教整个朋友圈的课程呢，我们是每天一块钱，你可以加入到一个高质量的朋友圈。",
+          "我们经常说人生说到底其实就是混一个高质量的朋友圈，所以我也欢迎大家能够加入到一个共同的朋友圈里面。"
+        ],
+        "sub_sentences_with_ts": [
+          {
+            "text": "第三个呢就是在这个朋友圈里面有陈老师生平结交的很多著名的学者、著名的好友，和大家交流，又能近距离的跟中国最优秀的学者请教整个朋友圈的课程呢，我们是每天一块钱，你可以加入到一个高质量的朋友圈。",
+            "start": 321.35,
+            "end": 339.5,
+            "align_score": 1.0,
+            "method": "asr_words",
+            "global_centrality": 0.594091,
+            "contribution": 0.00038397,
+            "gate": 0.674447,
+            "contribution_gated": 0.00025897,
+            "centrality_norm": 0.334267,
+            "contribution_norm": 0.488647,
+            "fused_score": 0.442333,
+            "frame_pool_times": [
+              321.35,
+              330.425,
+              339.5,
+              320.35,
+              349.77,
+              325.92,
+              330.49,
+              335.06,
+              339.63,
+              344.2
+            ],
+            "frame_pool_sources": [
+              "sub_start",
+              "sub_mid",
+              "sub_end",
+              "seg_left_pad",
+              "seg_right_pad",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global"
+            ],
+            "visual_sim_max": 0.294098,
+            "visual_sim_norm": 0.533735,
+            "text_score_norm_for_fusion": 0.501181,
+            "final_score": 0.510947
+          },
+          {
+            "text": "我们经常说人生说到底其实就是混一个高质量的朋友圈，所以我也欢迎大家能够加入到一个共同的朋友圈里面。",
+            "start": 339.5,
+            "end": 348.77,
+            "align_score": 0.9574,
+            "method": "asr_words",
+            "global_centrality": 0.554369,
+            "contribution": 0.00040996,
+            "gate": 0.4,
+            "contribution_gated": 0.00016398,
+            "centrality_norm": 0.121808,
+            "contribution_norm": 0.020111,
+            "fused_score": 0.05062,
+            "frame_pool_times": [
+              339.5,
+              344.135,
+              348.77,
+              320.35,
+              349.77,
+              325.92,
+              330.49,
+              335.06,
+              339.63,
+              344.2
+            ],
+            "frame_pool_sources": [
+              "sub_start",
+              "sub_mid",
+              "sub_end",
+              "seg_left_pad",
+              "seg_right_pad",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global"
+            ],
+            "visual_sim_max": 0.308753,
+            "visual_sim_norm": 0.83258,
+            "text_score_norm_for_fusion": 0.021174,
+            "final_score": 0.264596
+          }
+        ],
+        "topk_key_sub_sentences": [
+          {
+            "rank": 1,
+            "sub_idx": 0,
+            "text": "第三个呢就是在这个朋友圈里面有陈老师生平结交的很多著名的学者、著名的好友，和大家交流，又能近距离的跟中国最优秀的学者请教整个朋友圈的课程呢，我们是每天一块钱，你可以加入到一个高质量的朋友圈。",
+            "start": 321.35,
+            "end": 339.5,
+            "final_score": 0.510947,
+            "context_sentences": [
+              {
+                "role": "right_pad",
+                "sub_idx": 1,
+                "text": "我们经常说人生说到底其实就是混一个高质量的朋友圈，所以我也欢迎大家能够加入到一个共同的朋友圈里面。",
+                "start": 339.5,
+                "end": 348.77,
+                "final_score": 0.264596
+              }
+            ],
+            "frame_plan": [
+              {
+                "time": 321.35,
+                "source": "key_start"
+              },
+              {
+                "time": 330.425,
+                "source": "key_mid"
+              },
+              {
+                "time": 339.5,
+                "source": "key_end"
+              },
+              {
+                "time": 344.135,
+                "source": "right_pad_mid"
+              },
+              {
+                "time": 320.35,
+                "source": "clip_left_pad_3s"
+              },
+              {
+                "time": 349.77,
+                "source": "clip_right_pad_3s"
+              }
+            ]
+          },
+          {
+            "rank": 2,
+            "sub_idx": 1,
+            "text": "我们经常说人生说到底其实就是混一个高质量的朋友圈，所以我也欢迎大家能够加入到一个共同的朋友圈里面。",
+            "start": 339.5,
+            "end": 348.77,
+            "final_score": 0.264596,
+            "context_sentences": [
+              {
+                "role": "left_pad",
+                "sub_idx": 0,
+                "text": "第三个呢就是在这个朋友圈里面有陈老师生平结交的很多著名的学者、著名的好友，和大家交流，又能近距离的跟中国最优秀的学者请教整个朋友圈的课程呢，我们是每天一块钱，你可以加入到一个高质量的朋友圈。",
+                "start": 321.35,
+                "end": 339.5,
+                "final_score": 0.510947
+              }
+            ],
+            "frame_plan": [
+              {
+                "time": 339.5,
+                "source": "key_start"
+              },
+              {
+                "time": 344.135,
+                "source": "key_mid"
+              },
+              {
+                "time": 348.77,
+                "source": "key_end"
+              },
+              {
+                "time": 330.425,
+                "source": "left_pad_mid"
+              },
+              {
+                "time": 320.35,
+                "source": "clip_left_pad_3s"
+              },
+              {
+                "time": 349.77,
+                "source": "clip_right_pad_3s"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "video_id": "此行到海宁，我还有一个很重要的心愿，就是来一趟徐志摩的故居，给这位伟大的诗人以及思想家鞠个躬！ #徐志摩 #海宁 #陈浩武 #历史.mp3",
+    "segments": [
+      {
+        "start": 0.22,
+        "end": 30.82,
+        "text": "我这个此行海宁呢有一个很重的心愿，这个心愿就是要来一下徐志摩的故居，来拜见一下徐志摩。同时我要对徐志摩做一次道歉啊，因为我对这个历史人物长期以来是有在认知上是有偏见的。我记得当年我去英国剑桥大学马丁学院讲英国镜像中的中国，有人就跟我谈到徐志摩也曾经在剑桥上过学，他是一个很有影响的人物。",
+        "clip": {
+          "start": 0,
+          "end": 33.82,
+          "path": "time_clip/此行到海宁，我还有一个很重要的心愿，就是来一趟徐志摩的故居，给这位伟大的诗人以及思想家鞠个躬！ #徐志摩 #海宁 #陈浩武 #历史/segment_0001.mp4"
+        },
+        "sub_sentences": [
+          "我这个此行海宁呢有一个很重的心愿，这个心愿就是要来一下徐志摩的故居，来拜见一下徐志摩。",
+          "同时我要对徐志摩做一次道歉啊，因为我对这个历史人物长期以来是有在认知上是有偏见的。",
+          "我记得当年我去英国剑桥大学马丁学院讲英国镜像中的中国，有人就跟我谈到徐志摩也曾经在剑桥上过学，他是一个很有影响的人物。"
+        ],
+        "sub_sentences_with_ts": [
+          {
+            "text": "我这个此行海宁呢有一个很重的心愿，这个心愿就是要来一下徐志摩的故居，来拜见一下徐志摩。",
+            "start": 0.22,
+            "end": 8.37,
+            "align_score": 1.0,
+            "method": "asr_words",
+            "global_centrality": 0.674511,
+            "contribution": 0.00067025,
+            "gate": 1.0,
+            "contribution_gated": 0.00067025,
+            "centrality_norm": 0.760741,
+            "contribution_norm": 0.856654,
+            "fused_score": 0.82788,
+            "frame_pool_times": [
+              0.22,
+              4.295,
+              8.37,
+              -0.78,
+              31.82,
+              5.32,
+              10.42,
+              15.52,
+              20.62,
+              25.72
+            ],
+            "frame_pool_sources": [
+              "sub_start",
+              "sub_mid",
+              "sub_end",
+              "seg_left_pad",
+              "seg_right_pad",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global"
+            ],
+            "visual_sim_max": 0.307769,
+            "visual_sim_norm": 0.662741,
+            "text_score_norm_for_fusion": 0.918748,
+            "final_score": 0.841946
+          },
+          {
+            "text": "同时我要对徐志摩做一次道歉啊，因为我对这个历史人物长期以来是有在认知上是有偏见的。",
+            "start": 8.85,
+            "end": 18.115,
+            "align_score": 1.0,
+            "method": "asr_words",
+            "global_centrality": 0.710466,
+            "contribution": 0.00061125,
+            "gate": 1.0,
+            "contribution_gated": 0.00061125,
+            "centrality_norm": 0.877081,
+            "contribution_norm": 0.70406,
+            "fused_score": 0.755966,
+            "frame_pool_times": [
+              8.85,
+              13.482,
+              18.115,
+              -0.78,
+              31.82,
+              5.32,
+              10.42,
+              15.52,
+              20.62,
+              25.72
+            ],
+            "frame_pool_sources": [
+              "sub_start",
+              "sub_mid",
+              "sub_end",
+              "seg_left_pad",
+              "seg_right_pad",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global"
+            ],
+            "visual_sim_max": 0.32356,
+            "visual_sim_norm": 1.0,
+            "text_score_norm_for_fusion": 0.829438,
+            "final_score": 0.880607
+          },
+          {
+            "text": "我记得当年我去英国剑桥大学马丁学院讲英国镜像中的中国，有人就跟我谈到徐志摩也曾经在剑桥上过学，他是一个很有影响的人物。",
+            "start": 18.62,
+            "end": 30.82,
+            "align_score": 1.0,
+            "method": "asr_words",
+            "global_centrality": 0.684197,
+            "contribution": 0.0006547,
+            "gate": 1.0,
+            "contribution_gated": 0.0006547,
+            "centrality_norm": 0.792083,
+            "contribution_norm": 0.816425,
+            "fused_score": 0.809122,
+            "frame_pool_times": [
+              18.62,
+              24.72,
+              30.82,
+              -0.78,
+              31.82,
+              5.32,
+              10.42,
+              15.52,
+              20.62,
+              25.72
+            ],
+            "frame_pool_sources": [
+              "sub_start",
+              "sub_mid",
+              "sub_end",
+              "seg_left_pad",
+              "seg_right_pad",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global"
+            ],
+            "visual_sim_max": 0.306688,
+            "visual_sim_norm": 0.639647,
+            "text_score_norm_for_fusion": 0.895452,
+            "final_score": 0.818711
+          }
+        ],
+        "topk_key_sub_sentences": [
+          {
+            "rank": 1,
+            "sub_idx": 1,
+            "text": "同时我要对徐志摩做一次道歉啊，因为我对这个历史人物长期以来是有在认知上是有偏见的。",
+            "start": 8.85,
+            "end": 18.115,
+            "final_score": 0.880607,
+            "context_sentences": [
+              {
+                "role": "left_pad",
+                "sub_idx": 0,
+                "text": "我这个此行海宁呢有一个很重的心愿，这个心愿就是要来一下徐志摩的故居，来拜见一下徐志摩。",
+                "start": 0.22,
+                "end": 8.37,
+                "final_score": 0.841946
+              },
+              {
+                "role": "right_pad",
+                "sub_idx": 2,
+                "text": "我记得当年我去英国剑桥大学马丁学院讲英国镜像中的中国，有人就跟我谈到徐志摩也曾经在剑桥上过学，他是一个很有影响的人物。",
+                "start": 18.62,
+                "end": 30.82,
+                "final_score": 0.818711
+              }
+            ],
+            "frame_plan": [
+              {
+                "time": 8.85,
+                "source": "key_start"
+              },
+              {
+                "time": 13.482,
+                "source": "key_mid"
+              },
+              {
+                "time": 18.115,
+                "source": "key_end"
+              },
+              {
+                "time": 4.295,
+                "source": "left_pad_mid"
+              },
+              {
+                "time": 24.72,
+                "source": "right_pad_mid"
+              },
+              {
+                "time": 0.0,
+                "source": "clip_left_pad_3s"
+              },
+              {
+                "time": 31.82,
+                "source": "clip_right_pad_3s"
+              }
+            ]
+          },
+          {
+            "rank": 2,
+            "sub_idx": 0,
+            "text": "我这个此行海宁呢有一个很重的心愿，这个心愿就是要来一下徐志摩的故居，来拜见一下徐志摩。",
+            "start": 0.22,
+            "end": 8.37,
+            "final_score": 0.841946,
+            "context_sentences": [
+              {
+                "role": "right_pad",
+                "sub_idx": 1,
+                "text": "同时我要对徐志摩做一次道歉啊，因为我对这个历史人物长期以来是有在认知上是有偏见的。",
+                "start": 8.85,
+                "end": 18.115,
+                "final_score": 0.880607
+              }
+            ],
+            "frame_plan": [
+              {
+                "time": 0.22,
+                "source": "key_start"
+              },
+              {
+                "time": 4.295,
+                "source": "key_mid"
+              },
+              {
+                "time": 8.37,
+                "source": "key_end"
+              },
+              {
+                "time": 13.482,
+                "source": "right_pad_mid"
+              },
+              {
+                "time": 0.0,
+                "source": "clip_left_pad_3s"
+              },
+              {
+                "time": 31.82,
+                "source": "clip_right_pad_3s"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "start": 31.3,
+        "end": 62.955,
+        "text": "我就说他不就是写了一首破诗吗？挥挥手不带走一片云彩，我认为他是个花花公子。所以我我长期以来对徐志摩这个人，我对他没有一个完整的认知，对他的意义、对这个历史人物的意义是没有一个充分的肯定和表达的。后来我有一个机会来研究计划经济和市场经济百年的大论战，就从一九二零年米塞斯开始发表第一篇文章和波兰经济学兰格论战。",
+        "clip": {
+          "start": 28.3,
+          "end": 65.955,
+          "path": "time_clip/此行到海宁，我还有一个很重要的心愿，就是来一趟徐志摩的故居，给这位伟大的诗人以及思想家鞠个躬！ #徐志摩 #海宁 #陈浩武 #历史/segment_0002.mp4"
+        },
+        "sub_sentences": [
+          "我就说他不就是写了一首破诗吗？",
+          "挥挥手不带走一片云彩，我认为他是个花花公子。",
+          "所以我我长期以来对徐志摩这个人，我对他没有一个完整的认知，对他的意义、对这个历史人物的意义是没有一个充分的肯定和表达的。",
+          "后来我有一个机会来研究计划经济和市场经济百年的大论战，就从一九二零年米塞斯开始发表第一篇文章和波兰经济学兰格论战。"
+        ],
+        "sub_sentences_with_ts": [
+          {
+            "text": "我就说他不就是写了一首破诗吗？",
+            "start": 31.3,
+            "end": 33.58,
+            "align_score": 1.0,
+            "method": "asr_words",
+            "global_centrality": 0.5311,
+            "contribution": 0.00087023,
+            "gate": 0.4,
+            "contribution_gated": 0.00034809,
+            "centrality_norm": 0.29671,
+            "contribution_norm": 0.023552,
+            "fused_score": 0.105499,
+            "frame_pool_times": [
+              31.3,
+              32.44,
+              33.58,
+              30.3,
+              63.955,
+              36.576,
+              41.852,
+              47.127,
+              52.403,
+              57.679
+            ],
+            "frame_pool_sources": [
+              "sub_start",
+              "sub_mid",
+              "sub_end",
+              "seg_left_pad",
+              "seg_right_pad",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global"
+            ],
+            "visual_sim_max": 0.312999,
+            "visual_sim_norm": 0.774435,
+            "text_score_norm_for_fusion": 0.021626,
+            "final_score": 0.247469
+          },
+          {
+            "text": "挥挥手不带走一片云彩，我认为他是个花花公子。",
+            "start": 34.58,
+            "end": 38.94,
+            "align_score": 1.0,
+            "method": "asr_words",
+            "global_centrality": 0.508815,
+            "contribution": 0.00089622,
+            "gate": 0.4,
+            "contribution_gated": 0.00035849,
+            "centrality_norm": 0.224603,
+            "contribution_norm": 0.050433,
+            "fused_score": 0.102684,
+            "frame_pool_times": [
+              34.58,
+              36.76,
+              38.94,
+              30.3,
+              63.955,
+              36.576,
+              41.852,
+              47.127,
+              52.403,
+              57.679
+            ],
+            "frame_pool_sources": [
+              "sub_start",
+              "sub_mid",
+              "sub_end",
+              "seg_left_pad",
+              "seg_right_pad",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global"
+            ],
+            "visual_sim_max": 0.299882,
+            "visual_sim_norm": 0.494283,
+            "text_score_norm_for_fusion": 0.01813,
+            "final_score": 0.160976
+          },
+          {
+            "text": "所以我我长期以来对徐志摩这个人，我对他没有一个完整的认知，对他的意义、对这个历史人物的意义是没有一个充分的肯定和表达的。",
+            "start": 38.95,
+            "end": 49.67,
+            "align_score": 1.0,
+            "method": "asr_words",
+            "global_centrality": 0.748455,
+            "contribution": 0.00054497,
+            "gate": 1.0,
+            "contribution_gated": 0.00054497,
+            "centrality_norm": 1.0,
+            "contribution_norm": 0.532661,
+            "fused_score": 0.672863,
+            "frame_pool_times": [
+              38.95,
+              44.31,
+              49.67,
+              30.3,
+              63.955,
+              36.576,
+              41.852,
+              47.127,
+              52.403,
+              57.679
+            ],
+            "frame_pool_sources": [
+              "sub_start",
+              "sub_mid",
+              "sub_end",
+              "seg_left_pad",
+              "seg_right_pad",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global"
+            ],
+            "visual_sim_max": 0.318213,
+            "visual_sim_norm": 0.885805,
+            "text_score_norm_for_fusion": 0.726233,
+            "final_score": 0.774105
+          },
+          {
+            "text": "后来我有一个机会来研究计划经济和市场经济百年的大论战，就从一九二零年米塞斯开始发表第一篇文章和波兰经济学兰格论战。",
+            "start": 49.85,
+            "end": 62.955,
+            "align_score": 1.0,
+            "method": "asr_words",
+            "global_centrality": 0.610518,
+            "contribution": 0.00076646,
+            "gate": 0.787622,
+            "contribution_gated": 0.00060368,
+            "centrality_norm": 0.55368,
+            "contribution_norm": 0.684489,
+            "fused_score": 0.645246,
+            "frame_pool_times": [
+              49.85,
+              56.403,
+              62.955,
+              30.3,
+              63.955,
+              36.576,
+              41.852,
+              47.127,
+              52.403,
+              57.679
+            ],
+            "frame_pool_sources": [
+              "sub_start",
+              "sub_mid",
+              "sub_end",
+              "seg_left_pad",
+              "seg_right_pad",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global"
+            ],
+            "visual_sim_max": 0.307688,
+            "visual_sim_norm": 0.661,
+            "text_score_norm_for_fusion": 0.691936,
+            "final_score": 0.682655
+          }
+        ],
+        "topk_key_sub_sentences": [
+          {
+            "rank": 1,
+            "sub_idx": 2,
+            "text": "所以我我长期以来对徐志摩这个人，我对他没有一个完整的认知，对他的意义、对这个历史人物的意义是没有一个充分的肯定和表达的。",
+            "start": 38.95,
+            "end": 49.67,
+            "final_score": 0.774105,
+            "context_sentences": [
+              {
+                "role": "left_pad",
+                "sub_idx": 1,
+                "text": "挥挥手不带走一片云彩，我认为他是个花花公子。",
+                "start": 34.58,
+                "end": 38.94,
+                "final_score": 0.160976
+              },
+              {
+                "role": "right_pad",
+                "sub_idx": 3,
+                "text": "后来我有一个机会来研究计划经济和市场经济百年的大论战，就从一九二零年米塞斯开始发表第一篇文章和波兰经济学兰格论战。",
+                "start": 49.85,
+                "end": 62.955,
+                "final_score": 0.682655
+              }
+            ],
+            "frame_plan": [
+              {
+                "time": 38.95,
+                "source": "key_start"
+              },
+              {
+                "time": 44.31,
+                "source": "key_mid"
+              },
+              {
+                "time": 49.67,
+                "source": "key_end"
+              },
+              {
+                "time": 36.76,
+                "source": "left_pad_mid"
+              },
+              {
+                "time": 56.403,
+                "source": "right_pad_mid"
+              },
+              {
+                "time": 30.3,
+                "source": "clip_left_pad_3s"
+              },
+              {
+                "time": 63.955,
+                "source": "clip_right_pad_3s"
+              }
+            ]
+          },
+          {
+            "rank": 2,
+            "sub_idx": 3,
+            "text": "后来我有一个机会来研究计划经济和市场经济百年的大论战，就从一九二零年米塞斯开始发表第一篇文章和波兰经济学兰格论战。",
+            "start": 49.85,
+            "end": 62.955,
+            "final_score": 0.682655,
+            "context_sentences": [
+              {
+                "role": "left_pad",
+                "sub_idx": 2,
+                "text": "所以我我长期以来对徐志摩这个人，我对他没有一个完整的认知，对他的意义、对这个历史人物的意义是没有一个充分的肯定和表达的。",
+                "start": 38.95,
+                "end": 49.67,
+                "final_score": 0.774105
+              }
+            ],
+            "frame_plan": [
+              {
+                "time": 49.85,
+                "source": "key_start"
+              },
+              {
+                "time": 56.403,
+                "source": "key_mid"
+              },
+              {
+                "time": 62.955,
+                "source": "key_end"
+              },
+              {
+                "time": 44.31,
+                "source": "left_pad_mid"
+              },
+              {
+                "time": 30.3,
+                "source": "clip_left_pad_3s"
+              },
+              {
+                "time": 63.955,
+                "source": "clip_right_pad_3s"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "start": 62.955,
+        "end": 97.27,
+        "text": "从那个时候开始写，我就开始研究这一段历史。从一九二零年一直到今天，计划经济和市场经济它是如何在论战的，这个长达一百年的论战。后来我在香港中文大学讲了这场讲座，在这个过程当中，我发现我对徐志摩有一种极大的误解啊。其实徐志摩这个人他虽然仅仅只是一个文艺青年，而且他的生命也很短处，三十多岁就在一个意外当中就去世了，但是他给我们留下了极为珍贵的一个宝贵的思想遗产。",
+        "clip": {
+          "start": 59.955,
+          "end": 100.27,
+          "path": "time_clip/此行到海宁，我还有一个很重要的心愿，就是来一趟徐志摩的故居，给这位伟大的诗人以及思想家鞠个躬！ #徐志摩 #海宁 #陈浩武 #历史/segment_0003.mp4"
+        },
+        "sub_sentences": [
+          "从那个时候开始写，我就开始研究这一段历史。",
+          "从一九二零年一直到今天，计划经济和市场经济它是如何在论战的，这个长达一百年的论战。",
+          "后来我在香港中文大学讲了这场讲座，在这个过程当中，我发现我对徐志摩有一种极大的误解啊。",
+          "其实徐志摩这个人他虽然仅仅只是一个文艺青年，而且他的生命也很短处，三十多岁就在一个意外当中就去世了，但是他给我们留下了极为珍贵的一个宝贵的思想遗产。"
+        ],
+        "sub_sentences_with_ts": [
+          {
+            "text": "从那个时候开始写，我就开始研究这一段历史。",
+            "start": 62.955,
+            "end": 66.315,
+            "align_score": 0.9744,
+            "method": "asr_words",
+            "global_centrality": 0.622034,
+            "contribution": 0.00074995,
+            "gate": 0.874901,
+            "contribution_gated": 0.00065613,
+            "centrality_norm": 0.590943,
+            "contribution_norm": 0.820125,
+            "fused_score": 0.751371,
+            "frame_pool_times": [
+              62.955,
+              64.635,
+              66.315,
+              61.955,
+              98.27,
+              68.674,
+              74.393,
+              80.112,
+              85.832,
+              91.551
+            ],
+            "frame_pool_sources": [
+              "sub_start",
+              "sub_mid",
+              "sub_end",
+              "seg_left_pad",
+              "seg_right_pad",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global"
+            ],
+            "visual_sim_max": 0.298659,
+            "visual_sim_norm": 0.468163,
+            "text_score_norm_for_fusion": 0.823732,
+            "final_score": 0.717061
+          },
+          {
+            "text": "从一九二零年一直到今天，计划经济和市场经济它是如何在论战的，这个长达一百年的论战。",
+            "start": 66.315,
+            "end": 73.78,
+            "align_score": 0.987,
+            "method": "asr_words",
+            "global_centrality": 0.605877,
+            "contribution": 0.00077295,
+            "gate": 0.752449,
+            "contribution_gated": 0.00058161,
+            "centrality_norm": 0.538663,
+            "contribution_norm": 0.627418,
+            "fused_score": 0.600791,
+            "frame_pool_times": [
+              66.315,
+              70.047,
+              73.78,
+              61.955,
+              98.27,
+              68.674,
+              74.393,
+              80.112,
+              85.832,
+              91.551
+            ],
+            "frame_pool_sources": [
+              "sub_start",
+              "sub_mid",
+              "sub_end",
+              "seg_left_pad",
+              "seg_right_pad",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global"
+            ],
+            "visual_sim_max": 0.284679,
+            "visual_sim_norm": 0.169567,
+            "text_score_norm_for_fusion": 0.636727,
+            "final_score": 0.496579
+          },
+          {
+            "text": "后来我在香港中文大学讲了这场讲座，在这个过程当中，我发现我对徐志摩有一种极大的误解啊。",
+            "start": 73.78,
+            "end": 82.07,
+            "align_score": 0.963,
+            "method": "asr_words",
+            "global_centrality": 0.663063,
+            "contribution": 0.00068837,
+            "gate": 1.0,
+            "contribution_gated": 0.00068837,
+            "centrality_norm": 0.723699,
+            "contribution_norm": 0.903511,
+            "fused_score": 0.849568,
+            "frame_pool_times": [
+              73.78,
+              77.925,
+              82.07,
+              61.955,
+              98.27,
+              68.674,
+              74.393,
+              80.112,
+              85.832,
+              91.551
+            ],
+            "frame_pool_sources": [
+              "sub_start",
+              "sub_mid",
+              "sub_end",
+              "seg_left_pad",
+              "seg_right_pad",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global"
+            ],
+            "visual_sim_max": 0.319807,
+            "visual_sim_norm": 0.919857,
+            "text_score_norm_for_fusion": 0.945682,
+            "final_score": 0.937935
+          },
+          {
+            "text": "其实徐志摩这个人他虽然仅仅只是一个文艺青年，而且他的生命也很短处，三十多岁就在一个意外当中就去世了，但是他给我们留下了极为珍贵的一个宝贵的思想遗产。",
+            "start": 82.07,
+            "end": 97.27,
+            "align_score": 0.9645,
+            "method": "asr_words",
+            "global_centrality": 0.680611,
+            "contribution": 0.00066048,
+            "gate": 1.0,
+            "contribution_gated": 0.00066048,
+            "centrality_norm": 0.780479,
+            "contribution_norm": 0.831376,
+            "fused_score": 0.816107,
+            "frame_pool_times": [
+              82.07,
+              89.67,
+              97.27,
+              61.955,
+              98.27,
+              68.674,
+              74.393,
+              80.112,
+              85.832,
+              91.551
+            ],
+            "frame_pool_sources": [
+              "sub_start",
+              "sub_mid",
+              "sub_end",
+              "seg_left_pad",
+              "seg_right_pad",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global"
+            ],
+            "visual_sim_max": 0.314056,
+            "visual_sim_norm": 0.797011,
+            "text_score_norm_for_fusion": 0.904127,
+            "final_score": 0.871992
+          }
+        ],
+        "topk_key_sub_sentences": [
+          {
+            "rank": 1,
+            "sub_idx": 2,
+            "text": "后来我在香港中文大学讲了这场讲座，在这个过程当中，我发现我对徐志摩有一种极大的误解啊。",
+            "start": 73.78,
+            "end": 82.07,
+            "final_score": 0.937935,
+            "context_sentences": [
+              {
+                "role": "left_pad",
+                "sub_idx": 1,
+                "text": "从一九二零年一直到今天，计划经济和市场经济它是如何在论战的，这个长达一百年的论战。",
+                "start": 66.315,
+                "end": 73.78,
+                "final_score": 0.496579
+              },
+              {
+                "role": "right_pad",
+                "sub_idx": 3,
+                "text": "其实徐志摩这个人他虽然仅仅只是一个文艺青年，而且他的生命也很短处，三十多岁就在一个意外当中就去世了，但是他给我们留下了极为珍贵的一个宝贵的思想遗产。",
+                "start": 82.07,
+                "end": 97.27,
+                "final_score": 0.871992
+              }
+            ],
+            "frame_plan": [
+              {
+                "time": 73.78,
+                "source": "key_start"
+              },
+              {
+                "time": 77.925,
+                "source": "key_mid"
+              },
+              {
+                "time": 82.07,
+                "source": "key_end"
+              },
+              {
+                "time": 70.047,
+                "source": "left_pad_mid"
+              },
+              {
+                "time": 89.67,
+                "source": "right_pad_mid"
+              },
+              {
+                "time": 61.955,
+                "source": "clip_left_pad_3s"
+              },
+              {
+                "time": 98.27,
+                "source": "clip_right_pad_3s"
+              }
+            ]
+          },
+          {
+            "rank": 2,
+            "sub_idx": 3,
+            "text": "其实徐志摩这个人他虽然仅仅只是一个文艺青年，而且他的生命也很短处，三十多岁就在一个意外当中就去世了，但是他给我们留下了极为珍贵的一个宝贵的思想遗产。",
+            "start": 82.07,
+            "end": 97.27,
+            "final_score": 0.871992,
+            "context_sentences": [
+              {
+                "role": "left_pad",
+                "sub_idx": 2,
+                "text": "后来我在香港中文大学讲了这场讲座，在这个过程当中，我发现我对徐志摩有一种极大的误解啊。",
+                "start": 73.78,
+                "end": 82.07,
+                "final_score": 0.937935
+              }
+            ],
+            "frame_plan": [
+              {
+                "time": 82.07,
+                "source": "key_start"
+              },
+              {
+                "time": 89.67,
+                "source": "key_mid"
+              },
+              {
+                "time": 97.27,
+                "source": "key_end"
+              },
+              {
+                "time": 77.925,
+                "source": "left_pad_mid"
+              },
+              {
+                "time": 61.955,
+                "source": "clip_left_pad_3s"
+              },
+              {
+                "time": 98.27,
+                "source": "clip_right_pad_3s"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "start": 97.27,
+        "end": 119.55,
+        "text": "这个思想遗产集中表现在一百年前，就是今年是二零二五年，他在一九二五年发表了旅游杂技，在这个旅游杂技当中，他看到了当时的被宣传得很厉害的这个收俄真实的是一个什么样子。我觉得他在这一点的观察上非常的细致。",
+        "clip": {
+          "start": 94.27,
+          "end": 122.55,
+          "path": "time_clip/此行到海宁，我还有一个很重要的心愿，就是来一趟徐志摩的故居，给这位伟大的诗人以及思想家鞠个躬！ #徐志摩 #海宁 #陈浩武 #历史/segment_0004.mp4"
+        },
+        "sub_sentences": [
+          "这个思想遗产集中表现在一百年前，就是今年是二零二五年，他在一九二五年发表了旅游杂技，在这个旅游杂技当中，他看到了当时的被宣传得很厉害的这个收俄真实的是一个什么样子。",
+          "我觉得他在这一点的观察上非常的细致。"
+        ],
+        "sub_sentences_with_ts": [
+          {
+            "text": "这个思想遗产集中表现在一百年前，就是今年是二零二五年，他在一九二五年发表了旅游杂技，在这个旅游杂技当中，他看到了当时的被宣传得很厉害的这个收俄真实的是一个什么样子。",
+            "start": 97.27,
+            "end": 115.25,
+            "align_score": 0.9615,
+            "method": "asr_words",
+            "global_centrality": 0.679608,
+            "contribution": 0.00066221,
+            "gate": 1.0,
+            "contribution_gated": 0.00066221,
+            "centrality_norm": 0.777233,
+            "contribution_norm": 0.835846,
+            "fused_score": 0.818262,
+            "frame_pool_times": [
+              97.27,
+              106.26,
+              115.25,
+              96.27,
+              120.55,
+              100.983,
+              104.697,
+              108.41,
+              112.123,
+              115.837
+            ],
+            "frame_pool_sources": [
+              "sub_start",
+              "sub_mid",
+              "sub_end",
+              "seg_left_pad",
+              "seg_right_pad",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global"
+            ],
+            "visual_sim_max": 0.304647,
+            "visual_sim_norm": 0.596048,
+            "text_score_norm_for_fusion": 0.906803,
+            "final_score": 0.813577
+          },
+          {
+            "text": "我觉得他在这一点的观察上非常的细致。",
+            "start": 116.25,
+            "end": 119.55,
+            "align_score": 1.0,
+            "method": "asr_words",
+            "global_centrality": 0.620902,
+            "contribution": 0.00075167,
+            "gate": 0.86632,
+            "contribution_gated": 0.00065119,
+            "centrality_norm": 0.58728,
+            "contribution_norm": 0.807356,
+            "fused_score": 0.741333,
+            "frame_pool_times": [
+              116.25,
+              117.9,
+              119.55,
+              96.27,
+              120.55,
+              100.983,
+              104.697,
+              108.41,
+              112.123,
+              115.837
+            ],
+            "frame_pool_sources": [
+              "sub_start",
+              "sub_mid",
+              "sub_end",
+              "seg_left_pad",
+              "seg_right_pad",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global"
+            ],
+            "visual_sim_max": 0.297495,
+            "visual_sim_norm": 0.443296,
+            "text_score_norm_for_fusion": 0.811265,
+            "final_score": 0.700875
+          }
+        ],
+        "topk_key_sub_sentences": [
+          {
+            "rank": 1,
+            "sub_idx": 0,
+            "text": "这个思想遗产集中表现在一百年前，就是今年是二零二五年，他在一九二五年发表了旅游杂技，在这个旅游杂技当中，他看到了当时的被宣传得很厉害的这个收俄真实的是一个什么样子。",
+            "start": 97.27,
+            "end": 115.25,
+            "final_score": 0.813577,
+            "context_sentences": [
+              {
+                "role": "right_pad",
+                "sub_idx": 1,
+                "text": "我觉得他在这一点的观察上非常的细致。",
+                "start": 116.25,
+                "end": 119.55,
+                "final_score": 0.700875
+              }
+            ],
+            "frame_plan": [
+              {
+                "time": 97.27,
+                "source": "key_start"
+              },
+              {
+                "time": 106.26,
+                "source": "key_mid"
+              },
+              {
+                "time": 115.25,
+                "source": "key_end"
+              },
+              {
+                "time": 117.9,
+                "source": "right_pad_mid"
+              },
+              {
+                "time": 96.27,
+                "source": "clip_left_pad_3s"
+              },
+              {
+                "time": 120.55,
+                "source": "clip_right_pad_3s"
+              }
+            ]
+          },
+          {
+            "rank": 2,
+            "sub_idx": 1,
+            "text": "我觉得他在这一点的观察上非常的细致。",
+            "start": 116.25,
+            "end": 119.55,
+            "final_score": 0.700875,
+            "context_sentences": [
+              {
+                "role": "left_pad",
+                "sub_idx": 0,
+                "text": "这个思想遗产集中表现在一百年前，就是今年是二零二五年，他在一九二五年发表了旅游杂技，在这个旅游杂技当中，他看到了当时的被宣传得很厉害的这个收俄真实的是一个什么样子。",
+                "start": 97.27,
+                "end": 115.25,
+                "final_score": 0.813577
+              }
+            ],
+            "frame_plan": [
+              {
+                "time": 116.25,
+                "source": "key_start"
+              },
+              {
+                "time": 117.9,
+                "source": "key_mid"
+              },
+              {
+                "time": 119.55,
+                "source": "key_end"
+              },
+              {
+                "time": 106.26,
+                "source": "left_pad_mid"
+              },
+              {
+                "time": 96.27,
+                "source": "clip_left_pad_3s"
+              },
+              {
+                "time": 120.55,
+                "source": "clip_right_pad_3s"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "start": 120.05,
+        "end": 142.245,
+        "text": "他从中国出发，坐火车到西伯利亚去，后来到了莫斯科见到了很多人物，他就发现其实他眼中的收敛就是当时被认为是全世界人类未来发展方向的这么一个精神的坐标，并非是像人们所宣传的那个样子。",
+        "clip": {
+          "start": 117.05,
+          "end": 145.245,
+          "path": "time_clip/此行到海宁，我还有一个很重要的心愿，就是来一趟徐志摩的故居，给这位伟大的诗人以及思想家鞠个躬！ #徐志摩 #海宁 #陈浩武 #历史/segment_0005.mp4"
+        },
+        "sub_sentences": [
+          "他从中国出发，坐火车到西伯利亚去，后来到了莫斯科见到了很多人物，他就发现其实他眼中的收敛就是当时被认为是全世界人类未来发展方向的这么一个精神的坐标，并非是像人们所宣传的那个样子。"
+        ],
+        "sub_sentences_with_ts": [
+          {
+            "text": "他从中国出发，坐火车到西伯利亚去，后来到了莫斯科见到了很多人物，他就发现其实他眼中的收敛就是当时被认为是全世界人类未来发展方向的这么一个精神的坐标，并非是像人们所宣传的那个样子。",
+            "start": 120.05,
+            "end": 142.245,
+            "align_score": 1.0,
+            "method": "asr_words",
+            "global_centrality": 0.73093,
+            "contribution": 0.00057608,
+            "gate": 1.0,
+            "contribution_gated": 0.00057608,
+            "centrality_norm": 0.943297,
+            "contribution_norm": 0.61312,
+            "fused_score": 0.712173,
+            "frame_pool_times": [
+              120.05,
+              131.148,
+              142.245,
+              119.05,
+              143.245,
+              123.749,
+              127.448,
+              131.148,
+              134.847,
+              138.546
+            ],
+            "frame_pool_sources": [
+              "sub_start",
+              "sub_mid",
+              "sub_end",
+              "seg_left_pad",
+              "seg_right_pad",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global"
+            ],
+            "visual_sim_max": 0.308357,
+            "visual_sim_norm": 0.675295,
+            "text_score_norm_for_fusion": 0.775052,
+            "final_score": 0.745125
+          }
+        ],
+        "topk_key_sub_sentences": [
+          {
+            "rank": 1,
+            "sub_idx": 0,
+            "text": "他从中国出发，坐火车到西伯利亚去，后来到了莫斯科见到了很多人物，他就发现其实他眼中的收敛就是当时被认为是全世界人类未来发展方向的这么一个精神的坐标，并非是像人们所宣传的那个样子。",
+            "start": 120.05,
+            "end": 142.245,
+            "final_score": 0.745125,
+            "context_sentences": [],
+            "frame_plan": [
+              {
+                "time": 120.05,
+                "source": "key_start"
+              },
+              {
+                "time": 131.148,
+                "source": "key_mid"
+              },
+              {
+                "time": 142.245,
+                "source": "key_end"
+              },
+              {
+                "time": 119.05,
+                "source": "clip_left_pad_3s"
+              },
+              {
+                "time": 143.245,
+                "source": "clip_right_pad_3s"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "start": 142.565,
+        "end": 175.94,
+        "text": "当时的整个西方正处于一场经济大萧条，就是大家知道一九二九年的经济危机，一直到一九三三年，长达四年到五年的经济危机，一直到罗斯福的新政，啊采取凯恩斯主义，西方经济才开始收复。但是与此同时，苏联的经济是蓬勃发展，两个五年计划。经过了十年的发展，苏联建立了一系列的工业基础，苏联完成了一系列的这个重大的这个建设，苏联的经济成倍的翻番。",
+        "clip": {
+          "start": 139.565,
+          "end": 178.94,
+          "path": "time_clip/此行到海宁，我还有一个很重要的心愿，就是来一趟徐志摩的故居，给这位伟大的诗人以及思想家鞠个躬！ #徐志摩 #海宁 #陈浩武 #历史/segment_0006.mp4"
+        },
+        "sub_sentences": [
+          "当时的整个西方正处于一场经济大萧条，就是大家知道一九二九年的经济危机，一直到一九三三年，长达四年到五年的经济危机，一直到罗斯福的新政，啊采取凯恩斯主义，西方经济才开始收复。",
+          "但是与此同时，苏联的经济是蓬勃发展，两个五年计划。",
+          "经过了十年的发展，苏联建立了一系列的工业基础，苏联完成了一系列的这个重大的这个建设，苏联的经济成倍的翻番。"
+        ],
+        "sub_sentences_with_ts": [
+          {
+            "text": "当时的整个西方正处于一场经济大萧条，就是大家知道一九二九年的经济危机，一直到一九三三年，长达四年到五年的经济危机，一直到罗斯福的新政，啊采取凯恩斯主义，西方经济才开始收复。",
+            "start": 142.565,
+            "end": 159.335,
+            "align_score": 1.0,
+            "method": "asr_words",
+            "global_centrality": 0.638541,
+            "contribution": 0.00072569,
+            "gate": 1.0,
+            "contribution_gated": 0.00072569,
+            "centrality_norm": 0.644353,
+            "contribution_norm": 1.0,
+            "fused_score": 0.893306,
+            "frame_pool_times": [
+              142.565,
+              150.95,
+              159.335,
+              141.565,
+              176.94,
+              148.127,
+              153.69,
+              159.252,
+              164.815,
+              170.377
+            ],
+            "frame_pool_sources": [
+              "sub_start",
+              "sub_mid",
+              "sub_end",
+              "seg_left_pad",
+              "seg_right_pad",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global"
+            ],
+            "visual_sim_max": 0.293083,
+            "visual_sim_norm": 0.349063,
+            "text_score_norm_for_fusion": 1.0,
+            "final_score": 0.804719
+          },
+          {
+            "text": "但是与此同时，苏联的经济是蓬勃发展，两个五年计划。",
+            "start": 159.335,
+            "end": 165.38,
+            "align_score": 0.9565,
+            "method": "asr_words",
+            "global_centrality": 0.49431,
+            "contribution": 0.00091261,
+            "gate": 0.4,
+            "contribution_gated": 0.00036504,
+            "centrality_norm": 0.177667,
+            "contribution_norm": 0.067388,
+            "fused_score": 0.100472,
+            "frame_pool_times": [
+              159.335,
+              162.358,
+              165.38,
+              141.565,
+              176.94,
+              148.127,
+              153.69,
+              159.252,
+              164.815,
+              170.377
+            ],
+            "frame_pool_sources": [
+              "sub_start",
+              "sub_mid",
+              "sub_end",
+              "seg_left_pad",
+              "seg_right_pad",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global"
+            ],
+            "visual_sim_max": 0.31181,
+            "visual_sim_norm": 0.749053,
+            "text_score_norm_for_fusion": 0.015383,
+            "final_score": 0.235484
+          },
+          {
+            "text": "经过了十年的发展，苏联建立了一系列的工业基础，苏联完成了一系列的这个重大的这个建设，苏联的经济成倍的翻番。",
+            "start": 165.38,
+            "end": 175.94,
+            "align_score": 0.9592,
+            "method": "asr_words",
+            "global_centrality": 0.546976,
+            "contribution": 0.00085092,
+            "gate": 0.4,
+            "contribution_gated": 0.00034037,
+            "centrality_norm": 0.34808,
+            "contribution_norm": 0.003576,
+            "fused_score": 0.106927,
+            "frame_pool_times": [
+              165.38,
+              170.66,
+              175.94,
+              141.565,
+              176.94,
+              148.127,
+              153.69,
+              159.252,
+              164.815,
+              170.377
+            ],
+            "frame_pool_sources": [
+              "sub_start",
+              "sub_mid",
+              "sub_end",
+              "seg_left_pad",
+              "seg_right_pad",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global"
+            ],
+            "visual_sim_max": 0.310282,
+            "visual_sim_norm": 0.71642,
+            "text_score_norm_for_fusion": 0.0234,
+            "final_score": 0.231306
+          }
+        ],
+        "topk_key_sub_sentences": [
+          {
+            "rank": 1,
+            "sub_idx": 0,
+            "text": "当时的整个西方正处于一场经济大萧条，就是大家知道一九二九年的经济危机，一直到一九三三年，长达四年到五年的经济危机，一直到罗斯福的新政，啊采取凯恩斯主义，西方经济才开始收复。",
+            "start": 142.565,
+            "end": 159.335,
+            "final_score": 0.804719,
+            "context_sentences": [
+              {
+                "role": "right_pad",
+                "sub_idx": 1,
+                "text": "但是与此同时，苏联的经济是蓬勃发展，两个五年计划。",
+                "start": 159.335,
+                "end": 165.38,
+                "final_score": 0.235484
+              }
+            ],
+            "frame_plan": [
+              {
+                "time": 142.565,
+                "source": "key_start"
+              },
+              {
+                "time": 150.95,
+                "source": "key_mid"
+              },
+              {
+                "time": 159.335,
+                "source": "key_end"
+              },
+              {
+                "time": 162.358,
+                "source": "right_pad_mid"
+              },
+              {
+                "time": 141.565,
+                "source": "clip_left_pad_3s"
+              },
+              {
+                "time": 176.94,
+                "source": "clip_right_pad_3s"
+              }
+            ]
+          },
+          {
+            "rank": 2,
+            "sub_idx": 1,
+            "text": "但是与此同时，苏联的经济是蓬勃发展，两个五年计划。",
+            "start": 159.335,
+            "end": 165.38,
+            "final_score": 0.235484,
+            "context_sentences": [
+              {
+                "role": "left_pad",
+                "sub_idx": 0,
+                "text": "当时的整个西方正处于一场经济大萧条，就是大家知道一九二九年的经济危机，一直到一九三三年，长达四年到五年的经济危机，一直到罗斯福的新政，啊采取凯恩斯主义，西方经济才开始收复。",
+                "start": 142.565,
+                "end": 159.335,
+                "final_score": 0.804719
+              },
+              {
+                "role": "right_pad",
+                "sub_idx": 2,
+                "text": "经过了十年的发展，苏联建立了一系列的工业基础，苏联完成了一系列的这个重大的这个建设，苏联的经济成倍的翻番。",
+                "start": 165.38,
+                "end": 175.94,
+                "final_score": 0.231306
+              }
+            ],
+            "frame_plan": [
+              {
+                "time": 159.335,
+                "source": "key_start"
+              },
+              {
+                "time": 162.358,
+                "source": "key_mid"
+              },
+              {
+                "time": 165.38,
+                "source": "key_end"
+              },
+              {
+                "time": 150.95,
+                "source": "left_pad_mid"
+              },
+              {
+                "time": 170.66,
+                "source": "right_pad_mid"
+              },
+              {
+                "time": 141.565,
+                "source": "clip_left_pad_3s"
+              },
+              {
+                "time": 176.94,
+                "source": "clip_right_pad_3s"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "start": 176.42,
+        "end": 209.24,
+        "text": "所以在这个过程当中，以兰格为首的波兰经济学家和全球的知识分子集体左转。这个集体左转是什么含义呢？就是人们认为西方这一套已经根本就过时了，已经根本就靠不住了。西方。西方的道路已经穷途末路，世界的方向就是苏联的方向，苏联的方向就是计划经济的方向。在这么一个全球知识分子集体左转认知发生了重大的偏差的背景。",
+        "clip": {
+          "start": 173.42,
+          "end": 212.24,
+          "path": "time_clip/此行到海宁，我还有一个很重要的心愿，就是来一趟徐志摩的故居，给这位伟大的诗人以及思想家鞠个躬！ #徐志摩 #海宁 #陈浩武 #历史/segment_0007.mp4"
+        },
+        "sub_sentences": [
+          "所以在这个过程当中，以兰格为首的波兰经济学家和全球的知识分子集体左转。",
+          "这个集体左转是什么含义呢？",
+          "就是人们认为西方这一套已经根本就过时了，已经根本就靠不住了。",
+          "西方。",
+          "西方的道路已经穷途末路，世界的方向就是苏联的方向，苏联的方向就是计划经济的方向。",
+          "在这么一个全球知识分子集体左转认知发生了重大的偏差的背景。"
+        ],
+        "sub_sentences_with_ts": [
+          {
+            "text": "所以在这个过程当中，以兰格为首的波兰经济学家和全球的知识分子集体左转。",
+            "start": 176.42,
+            "end": 186.315,
+            "align_score": 1.0,
+            "method": "asr_words",
+            "global_centrality": 0.60019,
+            "contribution": 0.00078088,
+            "gate": 0.709351,
+            "contribution_gated": 0.00055392,
+            "centrality_norm": 0.520263,
+            "contribution_norm": 0.555814,
+            "fused_score": 0.545149,
+            "frame_pool_times": [
+              176.42,
+              181.368,
+              186.315,
+              175.42,
+              210.24,
+              181.89,
+              187.36,
+              192.83,
+              198.3,
+              203.77
+            ],
+            "frame_pool_sources": [
+              "sub_start",
+              "sub_mid",
+              "sub_end",
+              "seg_left_pad",
+              "seg_right_pad",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global"
+            ],
+            "visual_sim_max": 0.293499,
+            "visual_sim_norm": 0.357949,
+            "text_score_norm_for_fusion": 0.567626,
+            "final_score": 0.504722
+          },
+          {
+            "text": "这个集体左转是什么含义呢？",
+            "start": 186.735,
+            "end": 188.635,
+            "align_score": 1.0,
+            "method": "asr_words",
+            "global_centrality": 0.439401,
+            "contribution": 0.00096911,
+            "gate": 0.4,
+            "contribution_gated": 0.00038764,
+            "centrality_norm": 0.0,
+            "contribution_norm": 0.125836,
+            "fused_score": 0.088085,
+            "frame_pool_times": [
+              186.735,
+              187.685,
+              188.635,
+              175.42,
+              210.24,
+              181.89,
+              187.36,
+              192.83,
+              198.3,
+              203.77
+            ],
+            "frame_pool_sources": [
+              "sub_start",
+              "sub_mid",
+              "sub_end",
+              "seg_left_pad",
+              "seg_right_pad",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global"
+            ],
+            "visual_sim_max": 0.306664,
+            "visual_sim_norm": 0.639146,
+            "text_score_norm_for_fusion": 0.0,
+            "final_score": 0.191744
+          },
+          {
+            "text": "就是人们认为西方这一套已经根本就过时了，已经根本就靠不住了。",
+            "start": 188.855,
+            "end": 194.41,
+            "align_score": 1.0,
+            "method": "asr_words",
+            "global_centrality": 0.637429,
+            "contribution": 0.00072742,
+            "gate": 0.991578,
+            "contribution_gated": 0.00072129,
+            "centrality_norm": 0.640757,
+            "contribution_norm": 0.988627,
+            "fused_score": 0.884266,
+            "frame_pool_times": [
+              188.855,
+              191.632,
+              194.41,
+              175.42,
+              210.24,
+              181.89,
+              187.36,
+              192.83,
+              198.3,
+              203.77
+            ],
+            "frame_pool_sources": [
+              "sub_start",
+              "sub_mid",
+              "sub_end",
+              "seg_left_pad",
+              "seg_right_pad",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global"
+            ],
+            "visual_sim_max": 0.297928,
+            "visual_sim_norm": 0.452555,
+            "text_score_norm_for_fusion": 0.988773,
+            "final_score": 0.827908
+          },
+          {
+            "text": "西方。",
+            "start": 194.41,
+            "end": 194.91,
+            "align_score": 1.0,
+            "method": "asr_words",
+            "global_centrality": 0.539507,
+            "contribution": 0.0008601,
+            "gate": 0.4,
+            "contribution_gated": 0.00034404,
+            "centrality_norm": 0.323913,
+            "contribution_norm": 0.013071,
+            "fused_score": 0.106323,
+            "frame_pool_times": [
+              194.41,
+              194.66,
+              194.91,
+              175.42,
+              210.24,
+              181.89,
+              187.36,
+              192.83,
+              198.3,
+              203.77
+            ],
+            "frame_pool_sources": [
+              "sub_start",
+              "sub_mid",
+              "sub_end",
+              "seg_left_pad",
+              "seg_right_pad",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global"
+            ],
+            "visual_sim_max": 0.276739,
+            "visual_sim_norm": 0.0,
+            "text_score_norm_for_fusion": 0.02265,
+            "final_score": 0.015855
+          },
+          {
+            "text": "西方的道路已经穷途末路，世界的方向就是苏联的方向，苏联的方向就是计划经济的方向。",
+            "start": 194.91,
+            "end": 201.99,
+            "align_score": 1.0,
+            "method": "asr_words",
+            "global_centrality": 0.678173,
+            "contribution": 0.00066423,
+            "gate": 1.0,
+            "contribution_gated": 0.00066423,
+            "centrality_norm": 0.77259,
+            "contribution_norm": 0.841086,
+            "fused_score": 0.820537,
+            "frame_pool_times": [
+              194.91,
+              198.45,
+              201.99,
+              175.42,
+              210.24,
+              181.89,
+              187.36,
+              192.83,
+              198.3,
+              203.77
+            ],
+            "frame_pool_sources": [
+              "sub_start",
+              "sub_mid",
+              "sub_end",
+              "seg_left_pad",
+              "seg_right_pad",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global"
+            ],
+            "visual_sim_max": 0.29686,
+            "visual_sim_norm": 0.429731,
+            "text_score_norm_for_fusion": 0.909629,
+            "final_score": 0.765659
+          },
+          {
+            "text": "在这么一个全球知识分子集体左转认知发生了重大的偏差的背景。",
+            "start": 202.0,
+            "end": 209.24,
+            "align_score": 1.0,
+            "method": "asr_words",
+            "global_centrality": 0.688586,
+            "contribution": 0.0006476,
+            "gate": 1.0,
+            "contribution_gated": 0.0006476,
+            "centrality_norm": 0.806284,
+            "contribution_norm": 0.798083,
+            "fused_score": 0.800543,
+            "frame_pool_times": [
+              202.0,
+              205.62,
+              209.24,
+              175.42,
+              210.24,
+              181.89,
+              187.36,
+              192.83,
+              198.3,
+              203.77
+            ],
+            "frame_pool_sources": [
+              "sub_start",
+              "sub_mid",
+              "sub_end",
+              "seg_left_pad",
+              "seg_right_pad",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global"
+            ],
+            "visual_sim_max": 0.295884,
+            "visual_sim_norm": 0.408897,
+            "text_score_norm_for_fusion": 0.884798,
+            "final_score": 0.742028
+          }
+        ],
+        "topk_key_sub_sentences": [
+          {
+            "rank": 1,
+            "sub_idx": 2,
+            "text": "就是人们认为西方这一套已经根本就过时了，已经根本就靠不住了。",
+            "start": 188.855,
+            "end": 194.41,
+            "final_score": 0.827908,
+            "context_sentences": [
+              {
+                "role": "left_pad",
+                "sub_idx": 1,
+                "text": "这个集体左转是什么含义呢？",
+                "start": 186.735,
+                "end": 188.635,
+                "final_score": 0.191744
+              },
+              {
+                "role": "right_pad",
+                "sub_idx": 3,
+                "text": "西方。",
+                "start": 194.41,
+                "end": 194.91,
+                "final_score": 0.015855
+              }
+            ],
+            "frame_plan": [
+              {
+                "time": 188.855,
+                "source": "key_start"
+              },
+              {
+                "time": 191.632,
+                "source": "key_mid"
+              },
+              {
+                "time": 194.41,
+                "source": "key_end"
+              },
+              {
+                "time": 187.685,
+                "source": "left_pad_mid"
+              },
+              {
+                "time": 194.66,
+                "source": "right_pad_mid"
+              },
+              {
+                "time": 175.42,
+                "source": "clip_left_pad_3s"
+              },
+              {
+                "time": 210.24,
+                "source": "clip_right_pad_3s"
+              }
+            ]
+          },
+          {
+            "rank": 2,
+            "sub_idx": 4,
+            "text": "西方的道路已经穷途末路，世界的方向就是苏联的方向，苏联的方向就是计划经济的方向。",
+            "start": 194.91,
+            "end": 201.99,
+            "final_score": 0.765659,
+            "context_sentences": [
+              {
+                "role": "left_pad",
+                "sub_idx": 3,
+                "text": "西方。",
+                "start": 194.41,
+                "end": 194.91,
+                "final_score": 0.015855
+              },
+              {
+                "role": "right_pad",
+                "sub_idx": 5,
+                "text": "在这么一个全球知识分子集体左转认知发生了重大的偏差的背景。",
+                "start": 202.0,
+                "end": 209.24,
+                "final_score": 0.742028
+              }
+            ],
+            "frame_plan": [
+              {
+                "time": 194.91,
+                "source": "key_start"
+              },
+              {
+                "time": 198.45,
+                "source": "key_mid"
+              },
+              {
+                "time": 201.99,
+                "source": "key_end"
+              },
+              {
+                "time": 194.66,
+                "source": "left_pad_mid"
+              },
+              {
+                "time": 205.62,
+                "source": "right_pad_mid"
+              },
+              {
+                "time": 175.42,
+                "source": "clip_left_pad_3s"
+              },
+              {
+                "time": 210.24,
+                "source": "clip_right_pad_3s"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "start": 209.895,
+        "end": 234.99,
+        "text": "一个年轻的徐志摩看到了这个现象背后真实的、残酷的现实。所以他在西伯利亚坐火车的时候，他他经过一个火车站，他发现那些逃犯的这些青少年目光呆滞，一进男女伸手就是向别人要钱，要要吃的就是饥饿歧视。",
+        "clip": {
+          "start": 206.895,
+          "end": 237.99,
+          "path": "time_clip/此行到海宁，我还有一个很重要的心愿，就是来一趟徐志摩的故居，给这位伟大的诗人以及思想家鞠个躬！ #徐志摩 #海宁 #陈浩武 #历史/segment_0008.mp4"
+        },
+        "sub_sentences": [
+          "一个年轻的徐志摩看到了这个现象背后真实的、残酷的现实。",
+          "所以他在西伯利亚坐火车的时候，他他经过一个火车站，他发现那些逃犯的这些青少年目光呆滞，一进男女伸手就是向别人要钱，要要吃的就是饥饿歧视。"
+        ],
+        "sub_sentences_with_ts": [
+          {
+            "text": "一个年轻的徐志摩看到了这个现象背后真实的、残酷的现实。",
+            "start": 209.895,
+            "end": 216.495,
+            "align_score": 1.0,
+            "method": "asr_words",
+            "global_centrality": 0.714359,
+            "contribution": 0.00060463,
+            "gate": 1.0,
+            "contribution_gated": 0.00060463,
+            "centrality_norm": 0.889679,
+            "contribution_norm": 0.686951,
+            "fused_score": 0.747769,
+            "frame_pool_times": [
+              209.895,
+              213.195,
+              216.495,
+              208.895,
+              235.99,
+              214.078,
+              218.26,
+              222.442,
+              226.625,
+              230.808
+            ],
+            "frame_pool_sources": [
+              "sub_start",
+              "sub_mid",
+              "sub_end",
+              "seg_left_pad",
+              "seg_right_pad",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global"
+            ],
+            "visual_sim_max": 0.292437,
+            "visual_sim_norm": 0.335265,
+            "text_score_norm_for_fusion": 0.819258,
+            "final_score": 0.67406
+          },
+          {
+            "text": "所以他在西伯利亚坐火车的时候，他他经过一个火车站，他发现那些逃犯的这些青少年目光呆滞，一进男女伸手就是向别人要钱，要要吃的就是饥饿歧视。",
+            "start": 216.51,
+            "end": 234.99,
+            "align_score": 1.0,
+            "method": "asr_words",
+            "global_centrality": 0.549688,
+            "contribution": 0.00084746,
+            "gate": 0.4,
+            "contribution_gated": 0.00033898,
+            "centrality_norm": 0.356856,
+            "contribution_norm": 0.0,
+            "fused_score": 0.107057,
+            "frame_pool_times": [
+              216.51,
+              225.75,
+              234.99,
+              208.895,
+              235.99,
+              214.078,
+              218.26,
+              222.442,
+              226.625,
+              230.808
+            ],
+            "frame_pool_sources": [
+              "sub_start",
+              "sub_mid",
+              "sub_end",
+              "seg_left_pad",
+              "seg_right_pad",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global"
+            ],
+            "visual_sim_max": 0.30316,
+            "visual_sim_norm": 0.564299,
+            "text_score_norm_for_fusion": 0.023561,
+            "final_score": 0.185783
+          }
+        ],
+        "topk_key_sub_sentences": [
+          {
+            "rank": 1,
+            "sub_idx": 0,
+            "text": "一个年轻的徐志摩看到了这个现象背后真实的、残酷的现实。",
+            "start": 209.895,
+            "end": 216.495,
+            "final_score": 0.67406,
+            "context_sentences": [
+              {
+                "role": "right_pad",
+                "sub_idx": 1,
+                "text": "所以他在西伯利亚坐火车的时候，他他经过一个火车站，他发现那些逃犯的这些青少年目光呆滞，一进男女伸手就是向别人要钱，要要吃的就是饥饿歧视。",
+                "start": 216.51,
+                "end": 234.99,
+                "final_score": 0.185783
+              }
+            ],
+            "frame_plan": [
+              {
+                "time": 209.895,
+                "source": "key_start"
+              },
+              {
+                "time": 213.195,
+                "source": "key_mid"
+              },
+              {
+                "time": 216.495,
+                "source": "key_end"
+              },
+              {
+                "time": 225.75,
+                "source": "right_pad_mid"
+              },
+              {
+                "time": 208.895,
+                "source": "clip_left_pad_3s"
+              },
+              {
+                "time": 235.99,
+                "source": "clip_right_pad_3s"
+              }
+            ]
+          },
+          {
+            "rank": 2,
+            "sub_idx": 1,
+            "text": "所以他在西伯利亚坐火车的时候，他他经过一个火车站，他发现那些逃犯的这些青少年目光呆滞，一进男女伸手就是向别人要钱，要要吃的就是饥饿歧视。",
+            "start": 216.51,
+            "end": 234.99,
+            "final_score": 0.185783,
+            "context_sentences": [
+              {
+                "role": "left_pad",
+                "sub_idx": 0,
+                "text": "一个年轻的徐志摩看到了这个现象背后真实的、残酷的现实。",
+                "start": 209.895,
+                "end": 216.495,
+                "final_score": 0.67406
+              }
+            ],
+            "frame_plan": [
+              {
+                "time": 216.51,
+                "source": "key_start"
+              },
+              {
+                "time": 225.75,
+                "source": "key_mid"
+              },
+              {
+                "time": 234.99,
+                "source": "key_end"
+              },
+              {
+                "time": 213.195,
+                "source": "left_pad_mid"
+              },
+              {
+                "time": 208.895,
+                "source": "clip_left_pad_3s"
+              },
+              {
+                "time": 235.99,
+                "source": "clip_right_pad_3s"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "start": 234.99,
+        "end": 269.23,
+        "text": "在这个一个大地上弥漫，并没有像像宣传的这样是一个很好的情况。他到了莫斯科，他竟然看不到托尔斯泰的书籍，看不到陀思妥耶夫斯基的这个书籍，他感到非常的失望。所以徐志摩在这个背景之下提出了一个著名的血海，那他的这个言论经过了一百年的论证以后，他还是影响了很多的人。我就非常佩服的是这个年轻的诗人，我们看起来他是个浪荡公子，但是严格地讲他是特别有政治眼光的一个人。",
+        "clip": {
+          "start": 231.99,
+          "end": 272.23,
+          "path": "time_clip/此行到海宁，我还有一个很重要的心愿，就是来一趟徐志摩的故居，给这位伟大的诗人以及思想家鞠个躬！ #徐志摩 #海宁 #陈浩武 #历史/segment_0009.mp4"
+        },
+        "sub_sentences": [
+          "在这个一个大地上弥漫，并没有像像宣传的这样是一个很好的情况。",
+          "他到了莫斯科，他竟然看不到托尔斯泰的书籍，看不到陀思妥耶夫斯基的这个书籍，他感到非常的失望。",
+          "所以徐志摩在这个背景之下提出了一个著名的血海，那他的这个言论经过了一百年的论证以后，他还是影响了很多的人。",
+          "我就非常佩服的是这个年轻的诗人，我们看起来他是个浪荡公子，但是严格地讲他是特别有政治眼光的一个人。"
+        ],
+        "sub_sentences_with_ts": [
+          {
+            "text": "在这个一个大地上弥漫，并没有像像宣传的这样是一个很好的情况。",
+            "start": 234.99,
+            "end": 240.89,
+            "align_score": 0.9825,
+            "method": "asr_words",
+            "global_centrality": 0.583701,
+            "contribution": 0.00080329,
+            "gate": 0.584388,
+            "contribution_gated": 0.00046943,
+            "centrality_norm": 0.466911,
+            "contribution_norm": 0.337341,
+            "fused_score": 0.376212,
+            "frame_pool_times": [
+              234.99,
+              237.94,
+              240.89,
+              233.99,
+              270.23,
+              240.697,
+              246.403,
+              252.11,
+              257.817,
+              263.523
+            ],
+            "frame_pool_sources": [
+              "sub_start",
+              "sub_mid",
+              "sub_end",
+              "seg_left_pad",
+              "seg_right_pad",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global"
+            ],
+            "visual_sim_max": 0.283926,
+            "visual_sim_norm": 0.153487,
+            "text_score_norm_for_fusion": 0.357823,
+            "final_score": 0.296523
+          },
+          {
+            "text": "他到了莫斯科，他竟然看不到托尔斯泰的书籍，看不到陀思妥耶夫斯基的这个书籍，他感到非常的失望。",
+            "start": 240.89,
+            "end": 249.27,
+            "align_score": 0.9882,
+            "method": "asr_words",
+            "global_centrality": 0.573897,
+            "contribution": 0.00081629,
+            "gate": 0.51008,
+            "contribution_gated": 0.00041637,
+            "centrality_norm": 0.435186,
+            "contribution_norm": 0.200121,
+            "fused_score": 0.270641,
+            "frame_pool_times": [
+              240.89,
+              245.08,
+              249.27,
+              233.99,
+              270.23,
+              240.697,
+              246.403,
+              252.11,
+              257.817,
+              263.523
+            ],
+            "frame_pool_sources": [
+              "sub_start",
+              "sub_mid",
+              "sub_end",
+              "seg_left_pad",
+              "seg_right_pad",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global"
+            ],
+            "visual_sim_max": 0.297682,
+            "visual_sim_norm": 0.447299,
+            "text_score_norm_for_fusion": 0.226715,
+            "final_score": 0.29289
+          },
+          {
+            "text": "所以徐志摩在这个背景之下提出了一个著名的血海，那他的这个言论经过了一百年的论证以后，他还是影响了很多的人。",
+            "start": 249.27,
+            "end": 259.78,
+            "align_score": 0.96,
+            "method": "asr_words",
+            "global_centrality": 0.744995,
+            "contribution": 0.00055122,
+            "gate": 1.0,
+            "contribution_gated": 0.00055122,
+            "centrality_norm": 0.988808,
+            "contribution_norm": 0.548846,
+            "fused_score": 0.680834,
+            "frame_pool_times": [
+              249.27,
+              254.525,
+              259.78,
+              233.99,
+              270.23,
+              240.697,
+              246.403,
+              252.11,
+              257.817,
+              263.523
+            ],
+            "frame_pool_sources": [
+              "sub_start",
+              "sub_mid",
+              "sub_end",
+              "seg_left_pad",
+              "seg_right_pad",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global"
+            ],
+            "visual_sim_max": 0.305345,
+            "visual_sim_norm": 0.610957,
+            "text_score_norm_for_fusion": 0.736132,
+            "final_score": 0.69858
+          },
+          {
+            "text": "我就非常佩服的是这个年轻的诗人，我们看起来他是个浪荡公子，但是严格地讲他是特别有政治眼光的一个人。",
+            "start": 259.78,
+            "end": 269.23,
+            "align_score": 0.9787,
+            "method": "asr_words",
+            "global_centrality": 0.642123,
+            "contribution": 0.00072032,
+            "gate": 1.0,
+            "contribution_gated": 0.00072032,
+            "centrality_norm": 0.655945,
+            "contribution_norm": 0.986128,
+            "fused_score": 0.887073,
+            "frame_pool_times": [
+              259.78,
+              264.505,
+              269.23,
+              233.99,
+              270.23,
+              240.697,
+              246.403,
+              252.11,
+              257.817,
+              263.523
+            ],
+            "frame_pool_sources": [
+              "sub_start",
+              "sub_mid",
+              "sub_end",
+              "seg_left_pad",
+              "seg_right_pad",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global"
+            ],
+            "visual_sim_max": 0.309553,
+            "visual_sim_norm": 0.700846,
+            "text_score_norm_for_fusion": 0.992259,
+            "final_score": 0.904835
+          }
+        ],
+        "topk_key_sub_sentences": [
+          {
+            "rank": 1,
+            "sub_idx": 3,
+            "text": "我就非常佩服的是这个年轻的诗人，我们看起来他是个浪荡公子，但是严格地讲他是特别有政治眼光的一个人。",
+            "start": 259.78,
+            "end": 269.23,
+            "final_score": 0.904835,
+            "context_sentences": [
+              {
+                "role": "left_pad",
+                "sub_idx": 2,
+                "text": "所以徐志摩在这个背景之下提出了一个著名的血海，那他的这个言论经过了一百年的论证以后，他还是影响了很多的人。",
+                "start": 249.27,
+                "end": 259.78,
+                "final_score": 0.69858
+              }
+            ],
+            "frame_plan": [
+              {
+                "time": 259.78,
+                "source": "key_start"
+              },
+              {
+                "time": 264.505,
+                "source": "key_mid"
+              },
+              {
+                "time": 269.23,
+                "source": "key_end"
+              },
+              {
+                "time": 254.525,
+                "source": "left_pad_mid"
+              },
+              {
+                "time": 233.99,
+                "source": "clip_left_pad_3s"
+              },
+              {
+                "time": 270.23,
+                "source": "clip_right_pad_3s"
+              }
+            ]
+          },
+          {
+            "rank": 2,
+            "sub_idx": 2,
+            "text": "所以徐志摩在这个背景之下提出了一个著名的血海，那他的这个言论经过了一百年的论证以后，他还是影响了很多的人。",
+            "start": 249.27,
+            "end": 259.78,
+            "final_score": 0.69858,
+            "context_sentences": [
+              {
+                "role": "left_pad",
+                "sub_idx": 1,
+                "text": "他到了莫斯科，他竟然看不到托尔斯泰的书籍，看不到陀思妥耶夫斯基的这个书籍，他感到非常的失望。",
+                "start": 240.89,
+                "end": 249.27,
+                "final_score": 0.29289
+              },
+              {
+                "role": "right_pad",
+                "sub_idx": 3,
+                "text": "我就非常佩服的是这个年轻的诗人，我们看起来他是个浪荡公子，但是严格地讲他是特别有政治眼光的一个人。",
+                "start": 259.78,
+                "end": 269.23,
+                "final_score": 0.904835
+              }
+            ],
+            "frame_plan": [
+              {
+                "time": 249.27,
+                "source": "key_start"
+              },
+              {
+                "time": 254.525,
+                "source": "key_mid"
+              },
+              {
+                "time": 259.78,
+                "source": "key_end"
+              },
+              {
+                "time": 245.08,
+                "source": "left_pad_mid"
+              },
+              {
+                "time": 264.505,
+                "source": "right_pad_mid"
+              },
+              {
+                "time": 233.99,
+                "source": "clip_left_pad_3s"
+              },
+              {
+                "time": 270.23,
+                "source": "clip_right_pad_3s"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "start": 269.23,
+        "end": 298.85,
+        "text": "所以在全球知识分子集体左转的这个背景之下，他竟然能够深深地看到在这个乌托邦计划的背后，是要跨过一片血海这么一个残酷的事实。而且后来历史的发展经过了一百年，证明了徐志摩的判断是正确的。所以我说我这次来海里有一个很重要的心愿，就是我要在徐志摩的故居前，向这位逝去的人物深深鞠一躬，向他表示一声道歉。",
+        "clip": {
+          "start": 266.23,
+          "end": 301.85,
+          "path": "time_clip/此行到海宁，我还有一个很重要的心愿，就是来一趟徐志摩的故居，给这位伟大的诗人以及思想家鞠个躬！ #徐志摩 #海宁 #陈浩武 #历史/segment_0010.mp4"
+        },
+        "sub_sentences": [
+          "所以在全球知识分子集体左转的这个背景之下，他竟然能够深深地看到在这个乌托邦计划的背后，是要跨过一片血海这么一个残酷的事实。",
+          "而且后来历史的发展经过了一百年，证明了徐志摩的判断是正确的。",
+          "所以我说我这次来海里有一个很重要的心愿，就是我要在徐志摩的故居前，向这位逝去的人物深深鞠一躬，向他表示一声道歉。"
+        ],
+        "sub_sentences_with_ts": [
+          {
+            "text": "所以在全球知识分子集体左转的这个背景之下，他竟然能够深深地看到在这个乌托邦计划的背后，是要跨过一片血海这么一个残酷的事实。",
+            "start": 269.23,
+            "end": 281.97,
+            "align_score": 0.9587,
+            "method": "asr_words",
+            "global_centrality": 0.679116,
+            "contribution": 0.00066292,
+            "gate": 1.0,
+            "contribution_gated": 0.00066292,
+            "centrality_norm": 0.775643,
+            "contribution_norm": 0.837695,
+            "fused_score": 0.81908,
+            "frame_pool_times": [
+              269.23,
+              275.6,
+              281.97,
+              268.23,
+              299.85,
+              274.167,
+              279.103,
+              284.04,
+              288.977,
+              293.913
+            ],
+            "frame_pool_sources": [
+              "sub_start",
+              "sub_mid",
+              "sub_end",
+              "seg_left_pad",
+              "seg_right_pad",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global"
+            ],
+            "visual_sim_max": 0.298869,
+            "visual_sim_norm": 0.472661,
+            "text_score_norm_for_fusion": 0.907819,
+            "final_score": 0.777272
+          },
+          {
+            "text": "而且后来历史的发展经过了一百年，证明了徐志摩的判断是正确的。",
+            "start": 282.38,
+            "end": 287.3,
+            "align_score": 1.0,
+            "method": "asr_words",
+            "global_centrality": 0.681149,
+            "contribution": 0.0006597,
+            "gate": 1.0,
+            "contribution_gated": 0.0006597,
+            "centrality_norm": 0.782221,
+            "contribution_norm": 0.829372,
+            "fused_score": 0.815227,
+            "frame_pool_times": [
+              282.38,
+              284.84,
+              287.3,
+              268.23,
+              299.85,
+              274.167,
+              279.103,
+              284.04,
+              288.977,
+              293.913
+            ],
+            "frame_pool_sources": [
+              "sub_start",
+              "sub_mid",
+              "sub_end",
+              "seg_left_pad",
+              "seg_right_pad",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global"
+            ],
+            "visual_sim_max": 0.318152,
+            "visual_sim_norm": 0.884493,
+            "text_score_norm_for_fusion": 0.903034,
+            "final_score": 0.897472
+          },
+          {
+            "text": "所以我说我这次来海里有一个很重要的心愿，就是我要在徐志摩的故居前，向这位逝去的人物深深鞠一躬，向他表示一声道歉。",
+            "start": 287.3,
+            "end": 298.85,
+            "align_score": 0.9615,
+            "method": "asr_words",
+            "global_centrality": 0.628538,
+            "contribution": 0.00074041,
+            "gate": 0.924197,
+            "contribution_gated": 0.00068428,
+            "centrality_norm": 0.61199,
+            "contribution_norm": 0.892934,
+            "fused_score": 0.80865,
+            "frame_pool_times": [
+              287.3,
+              293.075,
+              298.85,
+              268.23,
+              299.85,
+              274.167,
+              279.103,
+              284.04,
+              288.977,
+              293.913
+            ],
+            "frame_pool_sources": [
+              "sub_start",
+              "sub_mid",
+              "sub_end",
+              "seg_left_pad",
+              "seg_right_pad",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global"
+            ],
+            "visual_sim_max": 0.303889,
+            "visual_sim_norm": 0.579861,
+            "text_score_norm_for_fusion": 0.894866,
+            "final_score": 0.800365
+          }
+        ],
+        "topk_key_sub_sentences": [
+          {
+            "rank": 1,
+            "sub_idx": 1,
+            "text": "而且后来历史的发展经过了一百年，证明了徐志摩的判断是正确的。",
+            "start": 282.38,
+            "end": 287.3,
+            "final_score": 0.897472,
+            "context_sentences": [
+              {
+                "role": "left_pad",
+                "sub_idx": 0,
+                "text": "所以在全球知识分子集体左转的这个背景之下，他竟然能够深深地看到在这个乌托邦计划的背后，是要跨过一片血海这么一个残酷的事实。",
+                "start": 269.23,
+                "end": 281.97,
+                "final_score": 0.777272
+              },
+              {
+                "role": "right_pad",
+                "sub_idx": 2,
+                "text": "所以我说我这次来海里有一个很重要的心愿，就是我要在徐志摩的故居前，向这位逝去的人物深深鞠一躬，向他表示一声道歉。",
+                "start": 287.3,
+                "end": 298.85,
+                "final_score": 0.800365
+              }
+            ],
+            "frame_plan": [
+              {
+                "time": 282.38,
+                "source": "key_start"
+              },
+              {
+                "time": 284.84,
+                "source": "key_mid"
+              },
+              {
+                "time": 287.3,
+                "source": "key_end"
+              },
+              {
+                "time": 275.6,
+                "source": "left_pad_mid"
+              },
+              {
+                "time": 293.075,
+                "source": "right_pad_mid"
+              },
+              {
+                "time": 268.23,
+                "source": "clip_left_pad_3s"
+              },
+              {
+                "time": 299.85,
+                "source": "clip_right_pad_3s"
+              }
+            ]
+          },
+          {
+            "rank": 2,
+            "sub_idx": 2,
+            "text": "所以我说我这次来海里有一个很重要的心愿，就是我要在徐志摩的故居前，向这位逝去的人物深深鞠一躬，向他表示一声道歉。",
+            "start": 287.3,
+            "end": 298.85,
+            "final_score": 0.800365,
+            "context_sentences": [
+              {
+                "role": "left_pad",
+                "sub_idx": 1,
+                "text": "而且后来历史的发展经过了一百年，证明了徐志摩的判断是正确的。",
+                "start": 282.38,
+                "end": 287.3,
+                "final_score": 0.897472
+              }
+            ],
+            "frame_plan": [
+              {
+                "time": 287.3,
+                "source": "key_start"
+              },
+              {
+                "time": 293.075,
+                "source": "key_mid"
+              },
+              {
+                "time": 298.85,
+                "source": "key_end"
+              },
+              {
+                "time": 284.84,
+                "source": "left_pad_mid"
+              },
+              {
+                "time": 268.23,
+                "source": "clip_left_pad_3s"
+              },
+              {
+                "time": 299.85,
+                "source": "clip_right_pad_3s"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "start": 298.85,
+        "end": 312.34,
+        "text": "为我当时认知的偏差道歉，也用这个行为来纪念一下我们海宁出的这么一个很伟大的一个私人学者，也是思想家，我现在给他鞠一躬。",
+        "clip": {
+          "start": 295.85,
+          "end": 315.34,
+          "path": "time_clip/此行到海宁，我还有一个很重要的心愿，就是来一趟徐志摩的故居，给这位伟大的诗人以及思想家鞠个躬！ #徐志摩 #海宁 #陈浩武 #历史/segment_0011.mp4"
+        },
+        "sub_sentences": [
+          "为我当时认知的偏差道歉，也用这个行为来纪念一下我们海宁出的这么一个很伟大的一个私人学者，也是思想家，我现在给他鞠一躬。"
+        ],
+        "sub_sentences_with_ts": [
+          {
+            "text": "为我当时认知的偏差道歉，也用这个行为来纪念一下我们海宁出的这么一个很伟大的一个私人学者，也是思想家，我现在给他鞠一躬。",
+            "start": 298.85,
+            "end": 312.34,
+            "align_score": 0.955,
+            "method": "asr_words",
+            "global_centrality": 0.696586,
+            "contribution": 0.00063449,
+            "gate": 1.0,
+            "contribution_gated": 0.00063449,
+            "centrality_norm": 0.83217,
+            "contribution_norm": 0.764173,
+            "fused_score": 0.784572,
+            "frame_pool_times": [
+              298.85,
+              305.595,
+              312.34,
+              297.85,
+              313.34,
+              301.098,
+              303.347,
+              305.595,
+              307.843,
+              310.092
+            ],
+            "frame_pool_sources": [
+              "sub_start",
+              "sub_mid",
+              "sub_end",
+              "seg_left_pad",
+              "seg_right_pad",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global",
+              "seg_global"
+            ],
+            "visual_sim_max": 0.309744,
+            "visual_sim_norm": 0.704924,
+            "text_score_norm_for_fusion": 0.864964,
+            "final_score": 0.816952
+          }
+        ],
+        "topk_key_sub_sentences": [
+          {
+            "rank": 1,
+            "sub_idx": 0,
+            "text": "为我当时认知的偏差道歉，也用这个行为来纪念一下我们海宁出的这么一个很伟大的一个私人学者，也是思想家，我现在给他鞠一躬。",
+            "start": 298.85,
+            "end": 312.34,
+            "final_score": 0.816952,
+            "context_sentences": [],
+            "frame_plan": [
+              {
+                "time": 298.85,
+                "source": "key_start"
+              },
+              {
+                "time": 305.595,
+                "source": "key_mid"
+              },
+              {
+                "time": 312.34,
+                "source": "key_end"
+              },
+              {
+                "time": 297.85,
+                "source": "clip_left_pad_3s"
+              },
+              {
+                "time": 313.34,
+                "source": "clip_right_pad_3s"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]
